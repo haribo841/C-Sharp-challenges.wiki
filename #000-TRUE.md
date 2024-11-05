@@ -23,4 +23,4 @@ This is because it performs a single operation: returning the boolean value `tru
 The space complexity of this function is also _O(1)_, which is constant space complexity.
 It doesn’t use any additional memory that scales with input size or any variables that would consume additional space. It only stores a constant boolean value (`true`) in memory temporarily for the return.
 
-![flowchart](https://diagrams.helpful.dev/d/d-r2/d-r2:pns7mr6M)
+![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:pns7mr6M)
