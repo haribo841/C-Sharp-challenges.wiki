@@ -30,6 +30,6 @@ _O(1)_, which is constant space complexity.
 The function uses a fixed amount of space for the input parameters `base` and `height`, and the return value.
 No additional memory is allocated dynamically.
 
-![flowchart](https://diagrams.helpful.dev/d/d-r2:tPAsfhXR)
+![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:tPAsfhXR)
 
 The bitwise right shift approach is faster than the arithmetic division for dividing by 2 when inputs are guaranteed to be non-negative. However, remember that bitwise shifts can give incorrect results if the product of base * height is negative, as it doesn't handle rounding in the same way.
