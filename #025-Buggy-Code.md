@@ -18,7 +18,7 @@ Can you help her?
 Don't overthink this challenge; it's not supposed to be hard.
 
 ### Time Complexity:
-The time complexity of `cubes` is _O(n)_, where 𝑛 is the length of the input string name. The function checks if `name` equals `"Mubashir"`, which is an_O(n)_ operation due to string comparison. Then, in the general greeting case, concatenation of the strings also takes _O(n)_ time, making the overall complexity _O(n)_.
+The time complexity of `cubes` is _O(n)_, where 𝑛 is the length of the input string name. The function checks if `name` equals `"Mubashir"`, which is an _O(n)_ operation due to string comparison. Then, in the general greeting case, concatenation of the strings also takes _O(n)_ time, making the overall complexity _O(n)_.
 
 ### Space Complexity:
 The space complexity is also _O(n)_, where 𝑛 is the length of the input string `name`. The function constructs a new string for the greeting, which has a size proportional to `name`.
