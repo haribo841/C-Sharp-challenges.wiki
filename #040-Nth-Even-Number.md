@@ -1,7 +1,7 @@
 # [Nth Even Number](https://edabit.com/challenge/WkH8NtZBLPiwGQJRx)
 Published by [Einy](https://edabit.com/user/5f6oSeq4r5WTXLdCQ)
 
-bugs data_structures loops numbers
+language_fundamentals math numbers
 
 Create a function that takes a number n and returns the nth even number beginning with 0 as the first.
 
