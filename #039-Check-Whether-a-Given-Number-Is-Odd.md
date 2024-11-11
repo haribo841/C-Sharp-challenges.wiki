@@ -1,7 +1,7 @@
 # [Fix the Error: Check Whether a Given Number Is Odd](https://edabit.com/challenge/qdvbkS9mkdztX8RRm)
 Published by [MattDESTROYER](https://edabit.com/user/qvCppNAZjAkNdBSu6)
 
-bugs data_structures loops numbers
+bugs data_structures numbers validation
 
 Éowyn has written the function `IsOdd()` to check if a given number is odd or not. Unfortunately, the function does not return the correct result for all the inputs. Help her fix the error.
 
