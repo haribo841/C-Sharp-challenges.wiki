@@ -20,4 +20,4 @@ Checking the last character of a string using EndsWith takes constant time _O(1)
 
 ### Space Complexity:
 The time complexity of this function is _O(1)_. The function uses a constant amount of space for temporary storage and the return value.
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:WIP)WIP
+![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:YXagniya)
