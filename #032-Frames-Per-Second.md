@@ -18,4 +18,4 @@ The time complexity of `frames` is _O(1)_, or constant time. The function perfor
 
 ### Space Complexity:
 The space complexity is also _O(1)_. The function only requires space for the input parameters (`minutes` and `fps`) and the return value (an integer). No additional memory is allocated that scales with the input size.
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:WIP)WIP
+![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:N53d3WUa)
