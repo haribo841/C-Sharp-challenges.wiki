@@ -32,7 +32,7 @@ To calculate the length of a number 𝑛, the function might involve either:
 ### Space Complexity:
 **Approach 1: Using String Conversion**
 1. **String allocation**: Converting 𝑛 to a string requires _O(log n)_ space to store the string representation of the number.
-2. Additional variables**: Constant space, _O(1)_.
+2. **Additional variables**: Constant space, _O(1)_.
 
 **Approach 2: Mathematical Calculation**
 1. **Additional variables**: Only constant space is used for the loop counter and intermediate calculations, so _O(1)_.
