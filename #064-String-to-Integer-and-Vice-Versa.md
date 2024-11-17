@@ -38,3 +38,5 @@ Don't forget to `return` the result.
 * Conversion to a string requires space proportional to the number of digits in the integer, so _O(log n)_.
 
 ![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:gVRouB1K)
+
+![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:8wrimiET)
