@@ -33,7 +33,7 @@ The surprising difference in benchmark results between EndsWith and ForeachLoop 
 The surprising difference in benchmark results between EndsWith and ForeachLoop can be explained by the following factors:
 
 1. Built-In Method Overhead (EndsWith)
-EndsWith("n") is a high-level API that provides additional functionality beyond just checking the last character. It supports:
+`EndsWith("n")` is a high-level API that provides additional functionality beyond just checking the last character. It supports:
 Culture-specific comparisons (e.g., ignoring case or diacritical marks in certain locales).
 Validation of the string input (e.g., ensuring it's not null).
 Handling multiple characters (e.g., "str.EndsWith("suffix")").
