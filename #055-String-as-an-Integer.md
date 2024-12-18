@@ -16,7 +16,7 @@ All numbers will be whole.
 All numbers will be positive.
 
 ### Time Complexity:
-The time complexity is _O(n)_, where 𝑛 is the length of the input string. This complexity results from iterating over each character in the string exactly once to parse the number (both int.Parse and Convert.ToInt32 and manual approaches).
+The time complexity is _O(n)_, where 𝑛 is the length of the input string. This complexity results from iterating over each character in the string exactly once to parse the number (both `int.Parse` and `Convert.ToInt32` and manual approaches).
 
 ### Space Complexity:
 The space complexity is _O(1)_ because the function only uses a fixed amount of extra space (for `result`, `sign`, and `index` variables), regardless of the input size.
