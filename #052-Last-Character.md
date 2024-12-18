@@ -30,19 +30,6 @@ The surprising difference in benchmark results between EndsWith and ForeachLoop 
   * Stores the last character and checks if it is `'n'`.
 * The simplicity of this method allows it to execute **much faster** because there’s no extra overhead from built-in optimizations, cultural checks, or extended functionality.
 
-The surprising difference in benchmark results between EndsWith and ForeachLoop can be explained by the following factors:
-
-1. Built-In Method Overhead (EndsWith)
-`EndsWith("n")` is a high-level API that provides additional functionality beyond just checking the last character. It supports:
-Culture-specific comparisons (e.g., ignoring case or diacritical marks in certain locales).
-Validation of the string input (e.g., ensuring it's not null).
-Handling multiple characters (e.g., "str.EndsWith("suffix")").
-Even though it is optimized in .NET, this added flexibility introduces some overhead, as it internally delegates to more complex logic.
-2. ForeachLoop Simplicity
-The ForeachLoop method is an extremely low-level implementation that does one specific task:
-Iterates through the string.
-Stores the last character and checks if it is 'n'.
-The simplicity of this method allows it to execute much faster because there’s no extra overhead from built-in optimizations, cultural checks, or extended functionality.
 3. **.NET Runtime Optimizations**
 * For ForeachLoop, the JIT (Just-In-Time) compiler likely **inlines** the method and eliminates unnecessary computations during optimization passes.
 * The loop is simple enough for the compiler to **vectorize** or optimize heavily, reducing its runtime further.
