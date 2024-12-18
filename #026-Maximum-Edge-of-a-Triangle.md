@@ -18,7 +18,7 @@ The side lengths of the triangle are positive integers.
 Don't forget to `return` the result.
 
 ### Time Complexity:
-The time complexity of `nextEdge` is _O(1)_, or constant time. The function performs a fixed number of operations (one addition and one subtraction), regardless of the values of `side1` and `side2`. Thus, the function completes in constant time.
+The time complexity of `nextEdge` is _O(1)_, or constant time. The function performs a fixed number of operations (one addition and one subtraction(or decremenation)), regardless of the values of `side1` and `side2`. Thus, the function completes in constant time.
 
 ### Space Complexity:
 The space complexity is also _O(1)_. The function only requires space to store the input parameters (`side1` and `side2`) and the return value (an integer). There is no additional memory allocation that varies with the input size.
