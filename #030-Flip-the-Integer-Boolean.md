@@ -10,7 +10,7 @@ An int boolean is same as a normal boolean, just 1 = `true` and 0 = `false`. Mak
 `FlipIntBool(0) ➞ 1`
 
 ### Time Complexity:
-The time complexity of `flipIntBool` is _O(1)_, or constant time. The function performs a single subtraction operation(or XOR), which completes in constant time regardless of the input value.
+The time complexity of `flipIntBool` is _O(1)_, or constant time. The function performs a single subtraction operation (or XOR), which completes in constant time regardless of the input value.
 
 ### Space Complexity:
 The space complexity is also _O(1)_. The function only requires space for the input parameter (`ib`) and the return value (an integer). There is no additional memory allocation that scales with the input size.
