@@ -16,7 +16,7 @@ Create a function that takes a string (a random name). If the last character of 
 The function must return a boolean value ( i.e. `true` or `false`).
 
 ### Time Complexity:
-Checking the last character of a string using EndsWith takes constant time _O(1)_, as it only looks at the final character without scanning the entire string. Although, manually iterating through the entire string `word` using a `foreach` loop is _O(n)_ t's also **400x** faster!
+Checking the last character of a string using EndsWith takes constant time _O(1)_, as it only looks at the final character without scanning the entire string. Although, manually iterating through the entire string `word` using a `foreach` loop is _O(n)_ but is also **400x** faster!
 The surprising difference in benchmark results between EndsWith and ForeachLoop can be explained by the following factors:
 1. **Built-In Method Overhead (**`EndsWith`**)**
 * EndsWith("n") is a **high-level API** that provides additional functionality beyond just checking the last character. It supports:
