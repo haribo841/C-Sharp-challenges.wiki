@@ -34,8 +34,12 @@ The surprising difference in benchmark results between EndsWith and ForeachLoop 
 * For ForeachLoop, the JIT (Just-In-Time) compiler likely **inlines** the method and eliminates unnecessary computations during optimization passes.
 * The loop is simple enough for the compiler to **vectorize** or optimize heavily, reducing its runtime further.
 
+Even better option is using index operator to simply chceck the last character. It is  _O(1)_ and more than twice faster than loop approach!
+
 ### Space Complexity:
 The time complexity of this function is _O(1)_. The function uses a constant amount of space for temporary storage and the return value.
 ![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:YXagniya)
 Manual approach:
 ![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:AhUWmm4c)
+Index operrator:
+![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:xF8pdAiw)
