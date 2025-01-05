@@ -1,4 +1,4 @@
-# [Both Zero, Negative or Positive](https://edabit.com/challenge/3mFk6gzjcrjN2Hruu)
+# [Char-to-ASCII](https://edabit.com/challenge/3mFk6gzjcrjN2Hruu)
 Published by [Nomore](https://edabit.com/user/p6ESyNjSyY6QbwMDW)
 
 algorithms numbers strings
