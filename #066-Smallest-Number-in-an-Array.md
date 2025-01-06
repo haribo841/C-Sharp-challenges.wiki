@@ -21,5 +21,5 @@ Test cases contain decimals.
 The time complexity of this function is _O(n)_. The function iterates through the array exactly once, performing a comparison operation for each element.
 
 ### Space Complexity:
-The time complexity of this function is _O(1)_,  because it uses a constant amount of additional memory, regardless of the size of the input array.
+The time complexity of this function is _O(1)_, because it uses a constant amount of additional memory, regardless of the size of the input array.
 ![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:5Mw8fsX8)
