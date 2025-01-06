@@ -17,5 +17,5 @@ Don't use the `%` operator to return the results.
 The time complexity of this function is _O(1)_ since the calculation involves a fixed number of arithmetic operations.
 
 ### Space Complexity:
-The time complexity of this function is _O(1)_. as no additional data structures or memory are used.
+The time complexity of this function is _O(1)_, as no additional data structures or memory are used.
 ![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:SMp4NVGv)
