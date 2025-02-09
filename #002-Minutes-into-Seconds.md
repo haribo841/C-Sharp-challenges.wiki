@@ -22,4 +22,4 @@ Multiplying `minutes` by 60 is a single arithmetic operation that does not depen
 The space complexity of this function is also _O(1)_, which is constant space complexity.
 The function only requires space to store the input parameter `minutes` and the return value (an integer), both of which take a fixed amount of space. It doesn’t use any additional space that would grow with the size of the input.
 
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:JdMCZq1r)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczMQts8i0_pzdWEX8DDKz-MJIs-IVUPHmQ3zNj9Y2emyH0hJyy_gM1nqXrhuvZat9gFrz2irhvkOTl5H9BUXYiUZhjXLNFVS61e_uLU53GSwJ9f4tCfMGeNaUiyrcQMn-DuTO-nl50uqK-oeXA7uf2ny=w1560-h782-s-no-gm?authuser=4)
