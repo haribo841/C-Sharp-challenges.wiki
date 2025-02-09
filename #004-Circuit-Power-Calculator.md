@@ -21,4 +21,4 @@ Multiplying `voltage` by `current` is a single arithmetic operation, and its exe
 The space complexity of this function is also _O(1)_, which is constant space complexity.
 The function only requires space to store the input parameters `voltage` and `current`, as well as the return value (an integer). No additional space is required that would vary with the size of the input.
 
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:smdc1XaE)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczMp3wj6FmUawSWjMYdkS74r1NakMyRBhOWft54Z70vMWxXtxf8TUh9bDKGCfse47HscRnxJF_7leyaXVP43mPm5nmpLNCN4CJ_iDZ_rKxpqPLMIm0bOv9nnn9mHA06IC0XPgisX6DaYeF6O8s94y7G9=w1493-h911-s-no-gm?authuser=4)
