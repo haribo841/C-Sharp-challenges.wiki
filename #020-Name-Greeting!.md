@@ -1,4 +1,4 @@
-# [Find the Perimeter of a Rectangle](https://edabit.com/challenge/Xu35uEo7JdGP35AKF)
+# [Name Greeting!](https://edabit.com/challenge/Xu35uEo7JdGP35AKF)
 Published by [Nomore](https://edabit.com/user/p6ESyNjSyY6QbwMDW)
 
 formatting language_fundamentals strings
