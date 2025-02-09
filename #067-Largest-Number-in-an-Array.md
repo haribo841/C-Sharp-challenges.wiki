@@ -18,4 +18,4 @@ The time complexity of this function is _O(n)_. The function iterates through th
 
 ### Space Complexity:
 The time complexity of this function is _O(1)_. The function uses a single variable largest for computation. No additional data structures are used.
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:wf2mhRrD)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczM1ags0qZmXbZn9tsVzEtZTbIcMtVfsmFcR_Mwas95d1hIbERX_An0t2BDJFtt-exQFCoJbULOarhohYqD2MAd54Ih707gvi7n3yAl8Vz7x9lWVCF01MJT_mqgHxAY9Om6WZqOFhSp1-UrceSqPrbIB=w972-h911-s-no-gm?authuser=4)
