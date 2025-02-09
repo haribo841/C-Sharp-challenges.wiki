@@ -21,4 +21,4 @@ The time complexity of `helloName` is _O(n)_, , where 𝑛 is the length of the 
 ### Space Complexity:
 The space complexity is also _O(n)_, where 𝑛 is the length of the input string `name`. The function creates a new string to hold the result, which has a length proportional to `name`. Therefore, the space required grows linearly with the length of the input string.
 
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:XZu7XCrp)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczPgznpAsuEBJNNE6ow1NBE7x3pFaNUWxBTUIBxMWqgi0nqpJ_r6BeVpczmaDtlcZ2jEqElIRODIDk8fgBV9W5thuHKUt9HQbPil09dwSufOtYsNFJzdsYuYtx5EaEcPxQaHhujm3ICPdlBDsP7qdC5l=w1560-h782-s-no-gm?authuser=4)
