@@ -23,4 +23,4 @@ _O(1)_, which is constant space complexity.
 
 The function only requires space to store the input parameters `a` and `b` and the return value (a boolean). No additional space is required that would vary with the input size.
 
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:FKeDILej)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczPsFcOPocntiq2-swCPZpICkrNynjGy5smkeRV1ZL73cgc6rNNzBhStjoI28hI-Wpij7h6FWnny665q8Mk2vGjsc1xBxCGMketAJ9WTg2cS8j_86oCvf-cPy77C7D_TtAwt2nU2h-mX2dfySRDL3bzY=w1018-h911-s-no-gm?authuser=4)
