@@ -17,4 +17,4 @@ The time complexity of `points` is _O(1)_, or constant time. Calculating the tot
 ### Space Complexity:
 The space complexity is also _O(1)_. The function only requires space to store the input parameters `twoPointers` and `threePointers` and the return value (an integer). No additional space is required that varies with input size.
 
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:4oSOzvfY)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOPe61SvmDqg_-o7snzL_-v6ORqmsa19hBiFpCHX1NagZ-pYXPy5epQ4XlFKQmnIfWb-wnS0rP089x571BM8Uixci2RXhRTCCxCeW4PHz71e1qM1QhLMAM_FWspFSXY_b5yhakSYI-0BMNMofMIxJlI=w1560-h782-s-no-gm?authuser=4)
