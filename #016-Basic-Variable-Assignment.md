@@ -19,4 +19,4 @@ The time complexity of this function is _O(n)_, where 𝑛 is the length of the 
 ### Space Complexity:
 The space complexity is also _O(n)_. The function creates a new string, `result`, with a length proportional to the length of `name`. Therefore, the space required scales linearly with the length of the input string.
 
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:psvGpx2L)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczPFwtAvaD46-67dJbj3pkXNoWRJHFtAiQ3FaYMSQjm_gNMQAz6mNN8xlsMxRRCrnxvl059jgFXleXZfDSNgk0RdwRXt0HT5Anw3eqrxOtGz0w0FZ0sf0w2GRg0UwvRNEA6rJ2F98ObLdm7ujPmrLe7R=w1493-h911-s-no-gm?authuser=4)
