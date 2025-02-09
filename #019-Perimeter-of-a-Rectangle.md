@@ -19,4 +19,4 @@ The time complexity of `findPerimeter` is _O(1)_, or constant time. The function
 ### Space Complexity:
 The space complexity is also _O(1)_. The function only requires space to store the input parameters `length` and `width` and the return value (an integer). No additional space is required that varies with the input size.
 
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:TXwrc4N9)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczNeMkNwfvDc65t3tO14Bw5HRnrhjhvGKDyH5KLMkhsNUecRpznsDPixua5OmGPuZ6FJT5hzhc0-mh3-YrHwyCqPX0uxqtqPSOW8l3-jbA5TBfPT8mZnOI_3mZdd_1bzF28yXllNRxw5bRtnTKHNwusv=w1560-h782-s-no-gm?authuser=4)
