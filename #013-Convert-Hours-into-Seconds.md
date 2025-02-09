@@ -22,4 +22,4 @@ Multiplying `hours` by 3600 is a single arithmetic operation that does not depen
 ### Space Complexity:
 The space complexity is also _O(1)_. The function only requires space to store the input parameter `hours` and the return value (an integer). No additional space is required that would vary with the input size.
 
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:CzKdkqW2)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczO1KThsxAh65_zL8WMrGKvQGpA5pfmeM_3RmM1tZ-UmdRbX8-X43zz-Yoo_uHldks6tg2pWELy0YgY8Lk8WjyL9tXbWcsxElHAx1-OnBpThZmvbIsx7jXN_nws7sIprABqwJZyJA3FSi1IvNsBZR5A5=w1560-h782-s-no-gm?authuser=4)
