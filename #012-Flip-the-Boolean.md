@@ -17,4 +17,4 @@ Negating a boolean value with the `!` operator is a single operation that does n
 
 ### Space Complexity:
 The space complexity is also _O(1)_. The function only requires space to store the input parameter boolean and the return value (a boolean). No additional space is required that would vary with the input size.
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:MImqMxRM)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczN24TDBgqTtZhcwYB2LA0m7zrktW89rYVnqhBM1p_SKPyzq_Ysccpxk6IsSfDCdODhQ2hpFRnA6rB608P6-YXY9kmV6Fs-8Sbv4R_7kkyp9_-50J0FBRumznEHMHj3OZCL7SzfhUj4xA0ZrEMmXj6s4=w1600-h802-s-no-gm?authuser=4)
