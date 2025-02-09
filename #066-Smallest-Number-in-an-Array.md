@@ -22,4 +22,4 @@ The time complexity of this function is _O(n)_. The function iterates through th
 
 ### Space Complexity:
 The time complexity of this function is _O(1)_, because it uses a constant amount of additional memory, regardless of the size of the input array.
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:5Mw8fsX8)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczPhubr3-nq6JkyUhChTwruHzHMSMHu_zXBWFGD7pzjMaLqz993pgRGmcYjlaOF6HVEH5PHxsALnBTRXO0z5nWKgsXuDF5KaiLrsbwF8KLQd6PeNCbX92seA-3Z4RY2D_qt1OIFThpMgOQy-my7B4Wz4=w972-h911-s-no-gm?authuser=4)
