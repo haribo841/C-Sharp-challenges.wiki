@@ -25,4 +25,4 @@ Multiplying `age` by 365 is a single arithmetic operation, which does not depend
 The space complexity of this function is also _O(1)_, which is constant space complexity.
 The function only requires space to store the input parameter `age` and the return value (an integer). No additional space is required that would vary with the input size.
 
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:QIcg7Tm9)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczMCljt-rZj4LK0rvPlgTYNimtXXxJwDQFDXjk88sjr_qrOZK1GVPtx0IoYJESrau5dS8A0ZCUwUhLnvFVw7Fy912GMM2B3ruvxrvLBw3SJ92wnPZ8mMPYhTF-EFChsA0ZqOu_uxgzUIs8Ij8TrETzjI=w1560-h782-s-no-gm?authuser=4)
