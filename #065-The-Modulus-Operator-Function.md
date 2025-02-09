@@ -18,4 +18,4 @@ The time complexity of this function is _O(1)_ since the calculation involves a 
 
 ### Space Complexity:
 The time complexity of this function is _O(1)_, as no additional data structures or memory are used.
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:SMp4NVGv)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOC7vn85QRhyXIcsS97UblWghieP4OpqPbPeCJ4Odlo0evR0tDcUoH7iTQhmEwzXWLsXGibXbKn8VMJG290-Z2NVPDrwkOndyif0bLv4HR_n9tVwoCu49n8y4ZSU9f0ctlCl5rXGrIzb93XqI891P74=w1101-h911-s-no-gm?authuser=4)
