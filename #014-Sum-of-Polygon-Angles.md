@@ -22,4 +22,4 @@ Calculating the internal angle sum involves a single arithmetic operation: subtr
 ### Space Complexity:
 The space complexity is also _O(1)_. The function only requires space to store the input parameter num and the return value (an integer). No additional space is required that varies with input size.
 
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:l7rf7zEq)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczMUO3TCQ-Sk1xcpRrc-4DOF6J6ZAg46yTAmqrd8Ep-QJXdAzjMxrEvDQBhOWtsLuYsJdeUZIDRmG5PDpTmzZ_Nqc25XX7yJQj0idBzMYuVqAzh24Wrrs8eyVl3NAUShFBRGB84zhCfthRqdlaeT_KZX=w1429-h911-s-no-gm?authuser=4)
