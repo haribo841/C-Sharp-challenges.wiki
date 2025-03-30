@@ -11,14 +11,13 @@ Create a function that takes a number as an argument, increments the number by +
 
 `Addition(-3) ➞ -2`
 
-Don't forget to `return` the result.
+* Don't forget to `return` the result.
 
-
-### Time Complexity:
+### Time Complexity
 The time complexity of this function is _O(1)_, which is constant time complexity.
 Incrementing a number by 1 is a single arithmetic operation that does not depend on the size of the input. Therefore, it will always complete in constant time.
 
-### Space Complexity:
+### Space Complexity
 The space complexity of this function is also _O(1)_, which is constant space complexity.
 The function only requires space to store the input parameter `num` and the return value (an integer), both of which take a fixed amount of space. It does not use any additional memory that would vary with the size of the input.
 
