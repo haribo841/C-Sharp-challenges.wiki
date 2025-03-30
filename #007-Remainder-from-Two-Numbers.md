@@ -17,15 +17,14 @@ The tests only use positive and negative integers.
 
 Don't forget to `return` the result.
 
-
-### Time Complexity:
+### Time Complexity
 _O(1)_, which is constant time complexity.
 
 Calculating the remainder using the modulus operator `%` is a single arithmetic operation, and its execution time does not depend on the values of `x` and `y`. Thus, the function will always complete in constant time.
 
-### Space Complexity:
+### Space Complexity
 _O(1)_, which is constant space complexity.
 
 The function only requires space to store the input parameters `x` and `y`, and the return value (an integer). No additional space is required that would vary with the input size.
 
-![flowchart](https://diagrams.helpful.dev/d/d-r2:QLkJ2AJa)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczPNhvyAFFpoKxvtclDU108iJES8V12o93CxT8sCiPjLNCIQ-IPXOnk-Ef5a60qmTgenv6GwIdPw4Rl-T_LLIOnQX8VDx9CeBxyjeocdedk5wDo7BOd35b6Zmdiw4ssgJrin0XrAEyD5IyXh_ynlZz-o=w1560-h782-s-no-gm?authuser=4)
