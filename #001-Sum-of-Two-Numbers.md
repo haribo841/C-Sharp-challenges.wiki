@@ -14,12 +14,11 @@ Create a function that takes two numbers as arguments and returns their sum.
 Notes
 Don't forget to `return` the result.
 
-
-### Time Complexity:
+### Time Complexity
 The time complexity of this function is _O(1)_, which is constant time complexity.
 Adding two integers is a single operation that doesn’t depend on the size of the inputs. The function will always execute in constant time regardless of the values of `a` and `b`.
 
-### Space Complexity:
+### Space Complexity
 The space complexity of this function is also _O(1)_, which is constant space complexity.
 The function only requires a small, fixed amount of space to store the input parameters and the return value (an integer). It doesn’t use any additional space that scales with input size.
 
