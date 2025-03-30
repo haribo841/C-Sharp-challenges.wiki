@@ -17,11 +17,11 @@ Ignore leap years and days between last birthday and now.
 
 Expect only positive integer inputs.
 
-### Time Complexity:
+### Time Complexity
 The time complexity of this function is _O(1)_, which is constant time complexity.
 Multiplying `age` by 365 is a single arithmetic operation, which does not depend on the input size. Therefore, the function will always complete in constant time.
 
-### Space Complexity:
+### Space Complexity
 The space complexity of this function is also _O(1)_, which is constant space complexity.
 The function only requires space to store the input parameter `age` and the return value (an integer). No additional space is required that would vary with the input size.
 
