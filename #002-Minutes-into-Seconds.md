@@ -14,11 +14,11 @@ Write a function that takes an integer `minutes` and converts it to seconds.
 Don't forget to `return` the result.
 
 
-### Time Complexity:
+### Time Complexity
 The time complexity of this function is _O(1)_, which is constant time complexity.
 Multiplying `minutes` by 60 is a single arithmetic operation that does not depend on the size of the input. Therefore, it always completes in constant time.
 
-### Space Complexity:
+### Space Complexity
 The space complexity of this function is also _O(1)_, which is constant space complexity.
 The function only requires space to store the input parameter `minutes` and the return value (an integer), both of which take a fixed amount of space. It doesn’t use any additional space that would grow with the size of the input.
 
