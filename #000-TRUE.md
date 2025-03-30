@@ -15,11 +15,11 @@ public class Program
 ```
 All you have to do is type `return true;` between the curly braces `{ }`.
 
-### Time Complexity:
+### Time Complexity
 The time complexity of this function is _O(1)_, which is constant time complexity.
 This is because it performs a single operation: returning the boolean value `true`. No matter how many times the function is called or what inputs might be (if it had any), the function will always complete in constant time.
 
-### Space Complexity:
+### Space Complexity
 The space complexity of this function is also _O(1)_, which is constant space complexity.
 It doesn’t use any additional memory that scales with input size or any variables that would consume additional space. It only stores a constant boolean value (`true`) in memory temporarily for the return.
 
