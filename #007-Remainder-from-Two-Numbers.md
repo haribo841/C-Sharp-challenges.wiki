@@ -27,4 +27,6 @@ _O(1)_, which is constant space complexity.
 
 The function only requires space to store the input parameters `x` and `y`, and the return value (an integer). No additional space is required that would vary with the input size.
 
-![flowchart](https://lh3.googleusercontent.com/pw/AP1GczPNhvyAFFpoKxvtclDU108iJES8V12o93CxT8sCiPjLNCIQ-IPXOnk-Ef5a60qmTgenv6GwIdPw4Rl-T_LLIOnQX8VDx9CeBxyjeocdedk5wDo7BOd35b6Zmdiw4ssgJrin0XrAEyD5IyXh_ynlZz-o=w1560-h782-s-no-gm?authuser=4)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOQE2psz0eNzmz-LH1zAmkgeVa1IbRCfHJNswMi0UoHfmV1Dkp5HEhmKjXQZhIkrSrGJThwGFW3em17Hcl_cIhJ4ysd5YjsjbIuru01egDksVvI4qR1QX_WlQLxx9O5Im2IPPH2cyWTsIxWl0bmFEn3=w1560-h782-s-no-gm?authuser=0)
+
+In C# the remainder has the **sign of the dividend**.
