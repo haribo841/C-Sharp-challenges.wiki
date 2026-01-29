@@ -25,3 +25,11 @@ _O(1)_, which is constant space complexity.
 The function only requires space to store the input parameter `a` and the return value (a boolean). No additional space is required that would vary with the input size.
 
 ![flowchart](https://lh3.googleusercontent.com/pw/AP1GczMO3VNb4kKISfJCCmoCQs_3aN-aqAjGpNNFKLzJFnZj8cYvp89B79AG0he5smuea70M__N9K2yFNQHIkQ0qLhO1elF7bdUgNhFbFu6orGgd_CIy0MJx_iviOvUMHn5QsPJNgAZeL6y0azIV2ZJoZc92=w1466-h911-s-no-gm?authuser=4)
+
+Important edge cases (behavior you should be aware of):
+
+* `double.NaN <= 0` is **false**, so the function returns `false` for `NaN`.
+
+* `double.NegativeInfinity <= 0` is **true**; `double.PositiveInfinity <= 0` is **false**.
+
+* `-0.0 <= 0` is **true** (IEEE-754 semantics treat `-0.0 == 0.0`).
