@@ -38,3 +38,14 @@ Values like `0.001 ns` or `0.02 ns` are physically impossible on real hardware. 
 Median equal zero means that in most measurements there was no executable code left to time. The JIT constant-folded and/or eliminated the entire benchmark body.
 
 Those differences are **not execution cost**. They are noise, and they do **not** mean that `ConstantAccess` is slower.
+
+In disassembly terms, most benchmarks reduce to something like:
+```
+ret
+```
+or
+```
+mov eax, 1
+ret
+```
+and sometimes even that is eliminated. All variants compile to equivalent machine code.
