@@ -25,3 +25,5 @@ The function only requires a small, fixed amount of space to store the input par
 ![flowchart](https://lh3.googleusercontent.com/pw/AP1GczNVieXLZLbgtFaUoOvyceMHY8-F4NEs3G2fcppVgTmtkT-3FqfLT3ZX4w6Xj2o2D-n25ArYp-zxXsOZqFm9CWArvXl7vikFQ8UExplHHhGtr_u8FggLla9V1scNUUNVewczHrktzH3Taf5sRODOWadZ=w1493-h911-s-no-gm?authuser=4)
 
 There is no meaningful runtime difference between the expression-bodied method and the block-bodied one; the operation itself (`+`) dominates and will be inlined.
+
+C# arithmetic is unchecked by default unless your project enables checked arithmetic. To catch overflow at runtime use `checked`.
