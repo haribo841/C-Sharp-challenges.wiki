@@ -31,4 +31,6 @@ No additional memory is allocated dynamically.
 
 ![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOplYwH8Oa3pK3ocPPVZGOi7Xn7KLB0NUaWmJuQuU9bLgqq9ZSIulU238S1NwOH2p9WNjrn5RvKq2Vifx_rZW46R2tsZMMvt7xhtuOcG10PmsUddi7Rud41w7koCTI7alQsobHA7FLR6Xof8et_3T5H=w1493-h911-s-no-gm?authuser=4)
 
+In C#, `>>` on int is an _arithmetic right shift_. For negative numbers it rounds toward negative infinity, not toward zero.
+
 The bitwise right shift approach is faster than the arithmetic division for dividing by 2 when inputs are guaranteed to be non-negative. However, remember that bitwise shifts can give incorrect results if the product of base * height is negative, as it doesn't handle rounding in the same way.
