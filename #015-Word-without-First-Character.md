@@ -1,15 +1,17 @@
-# [Are the Numbers Equal?](https://edabit.com/challenge/e7Bxnaspmr3kMPYWg)
-Published by [Nomore](https://edabit.com/user/p6ESyNjSyY6QbwMDW)
+# [Word without First Character](https://edabit.com/challenge/TSnCTC6QiW4m5wCjj)
+Published by [Mubashir Hassan](https://edabit.com/user/T6iBEE2jp7f7iEF2P)
 
-conditions language_fundamentals logic
+formatting language_fundamentals strings noC#substitute
 
-Create a function that takes two integers and checks if they are equal.
+Create a function that takes a word and returns the new word without including the first character.
 
-`IsSameNum(4, 8) ➞  true`
+`newWord("apple") ➞ "pple"`
 
-`IsSameNum(2, 2) ➞  true`
+`newWord("cherry") ➞ "herry"`
 
-`IsSameNum(0, 6) ➞ false`
+`newWord("plum") ➞ "lum"`
+
+The input is always a valid word.
 
 ### Time Complexity:
 The time complexity of the `isEqual` function is  _O(1)_.
