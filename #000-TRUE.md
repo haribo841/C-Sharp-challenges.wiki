@@ -24,3 +24,17 @@ The space complexity of this function is also _O(1)_, which is constant space co
 It doesn’t use any additional memory that scales with input size or any variables that would consume additional space. It only stores a constant boolean value (`true`) in memory temporarily for the return.
 
 ![flowchart](https://lh3.googleusercontent.com/pw/AP1GczPfzKp4_C6omd1c-TsIGICj4-86l9hJsgUgB2F0H3BN3sb9yDIVsvXlqSLgiQKHqQZ0PXxUhY-gBiyMVKadoH5FuUIxVg0GCy-VcdeT7zuhTxb0WaW1SFVGa3uSGTT9fKd8MJ_cxVPmt1BbhulTRiux=w1560-h443-s-no-gm?authuser=4)
+
+| Method         | Mean      | Error     | StdDev    | Median    | Rank | Allocated | machine-code level|
+|--------------- |----------:|----------:|----------:|----------:|-----:|----------:|----------:|
+| MethodCall     | 0.0010 ns | 0.0016 ns | 0.0015 ns | 0.0000 ns |    1 |         - |→ inlined → folded to constant|
+| PropertyAccess | 0.0021 ns | 0.0035 ns | 0.0031 ns | 0.0000 ns |    1 |         - |→ inlined → folded to constant|
+| FieldAccess    | 0.0015 ns | 0.0046 ns | 0.0041 ns | 0.0000 ns |    1 |         - |→ loaded or folded|
+| ConstantAccess | 0.0210 ns | 0.0167 ns | 0.0223 ns | 0.0166 ns |    1 |         - |const → compile-time literal|
+| | | | | | | |benchmark method body → effectively empty
+
+Values like `0.001 ns` or `0.02 ns` are physically impossible on real hardware. A single CPU cycle is ~0.3 ns at 3 GHz. Anything below that is an artifact of BenchmarkDotNet’s statistical model once the JIT removes all meaningful work.
+
+Median equal zero means that in most measurements there was no executable code left to time. The JIT constant-folded and/or eliminated the entire benchmark body.
+
+Those differences are **not execution cost**. They are noise, and they do **not** mean that `ConstantAccess` is slower.
