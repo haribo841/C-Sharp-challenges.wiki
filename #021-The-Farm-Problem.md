@@ -30,3 +30,12 @@ The time complexity of `animals` is _O(1)_, or constant time. The function perfo
 The space complexity is also _O(1)_. The function only requires space to store the input parameters (`chickens`, `cows`, and `pigs`) and the return value (an integer). No additional space is required that varies with input size.
 
 ![flowchart](https://lh3.googleusercontent.com/pw/AP1GczPIjTIvZ3yqF06QTuJ_OOqbKlrF3BqG68KcKQ-qGYxQkm-Wo3WHHCoQX1IonYD4iAMzjXmr2F1VS_kK6NdZBMRnhLGlZW-4URX25MU7H7vn1fhE3spV5TIQKqpgpU4CQ65b4vPo7_GuWg7H9Dc7SPXr=w1600-h802-s-no-gm?authuser=4)
+
+
+Implementation | Relative speed | Notes
+-- | -- | --
+Animals_Mul | Fastest (tie) | Simple arithmetic, JIT optimizes fully
+Animals_Grouped | Fastest (tie) | Same generated machine code as Mul
+Animals_Expanded | Fastest (tie) | Often optimized to zero-cost by JIT
+Animals_Shift | Fastest (tie) | No advantage over multiplication
+Animals_Checked | Slowest | Extra overflow checks prevent full optimization
