@@ -18,4 +18,5 @@ The time complexity of `convert` is _O(1)_, or constant time. The function perfo
 
 ### Space Complexity:
 The space complexity is also _O(1)_. The function only requires space for the input parameters (`hours` and `minutes`) and the return value (an integer). No additional space is required that scales with input size.
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:ztT88TF7)
+
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczNNpr0KHu2HahGfw8pFu8uPeEmgJRiouaBxRpaGuuYMz0Dn12-NslJuVCq9svbOac25qBsE5Ae-cs38nqAyKeIHVhC2LqzLWDxuBDxI_-LfPAU5RZEes7rvDlvLDoQKPdUU2WSYTjqMUq9b7-0UxzN8=w345-h911-s-no-gm?authuser=0)
