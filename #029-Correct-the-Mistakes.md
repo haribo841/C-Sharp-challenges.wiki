@@ -1,23 +1,26 @@
-# [Correct the Mistakes](https://edabit.com/challenge/dWoZAR2iXWqn8ieCa)
-Published by [Nomore](https://edabit.com/user/p6ESyNjSyY6QbwMDW)
+# [Buggy Code (Part 4)](https://edabit.com/challenge/uEHqNqt7MBEvn9QKa) 
+Published by [Mubashir Hassan](https://edabit.com/user/T6iBEE2jp7f7iEF2P)
 
-algebra bugs language_fundamentals
+bugs conditions strings
 
-Fix the code in the code tab to pass this challenge (only syntax errors). Look at the examples below to get an idea of what the function should do.
+Emmy has written a function that returns a greeting to users. However, she's in love with **Mubashir**, and would like to greet him slightly differently. She added a special case in her function, but she made a mistake.
 
-`Squared(5) ➞ 25`
+Can you help her?
 
-`Squared(9) ➞ 81`
+`greeting("Matt") ➞ "Hello, Matt!"`
 
-`Squared(100) ➞ 10000`
+`greeting("Helen") ➞ "Hello, Helen!"`
+
+`greeting("Mubashir") ➞ "Hello, my Love!"`
 
 **READ EVERY WORD CAREFULLY, CHARACTER BY CHARACTER!**
 
 Don't overthink this challenge; it's not supposed to be hard.
 
 ### Time Complexity:
-The time complexity of `squared` is _O(1)_, or constant time. The function performs a single multiplication operation, which completes in constant time regardless of the value of `b`.
+The time complexity of `cubes` is _O(n)_, where 𝑛 is the length of the input string name. The function checks if `name` equals `"Mubashir"`, which is an _O(n)_ operation due to string comparison. Then, in the general greeting case, concatenation of the strings also takes _O(n)_ time, making the overall complexity _O(n)_.
 
 ### Space Complexity:
-The space complexity is also _O(1)_. The function only requires space for the input parameter (`b`) and the return value (an integer). No additional memory allocation is required that scales with the input size.
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:zUjYOL0G)
+The space complexity is also _O(n)_, where 𝑛 is the length of the input string `name`. The function constructs a new string for the greeting, which has a size proportional to `name`.
+
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczNYumbmQ162uysb6bnhBxqSNKlUSeR1SfvrgBETvIzKjw-Ve0PrtY1zKEadDnXj4kp-rUcGOq_nrn1G6on9Aa4WOW0KIiDZHmebO7dQCwV73-8INCk8aJLaMT1HecWJc-V_Yh2C54A2dOgQPZXChHEV=w588-h911-s-no-gm?authuser=0)
