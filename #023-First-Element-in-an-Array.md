@@ -19,7 +19,7 @@ The time complexity of `getFirstValue` is _O(1)_, or constant time. Accessing th
 ### Space Complexity:
 The space complexity is also _O(1)_. The function does not use any additional memory that scales with the input size; it simply returns a reference to the first element of the input array.
 
-![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:4WuoiirK)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOcZ8Hklltucs1eIxFeL30E0flg8lDgAthdpJ4o3KVG5L3T0tMG-8vQDJY-kdMQB6pmWp2bjowffvyleLLm2oIhhOAZDyQWqs6sNWSYBpO5p-xw7wvBSQUWC81QBkJJSFzwU9bDE191ut7iq2D_Y5EI=w866-h911-s-no-gm?authuser=0)
 
 * `Index` methods showed the fastest execution times, with consistently achieving the shortest mean times, ranging from **0.89 to 1.07 ns**.
 * `First` methods averaged around **34–39 ns**.
