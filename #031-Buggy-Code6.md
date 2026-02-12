@@ -1,5 +1,5 @@
 # [Buggy Code (Part 6)](https://edabit.com/challenge/ebQDyQYgs9Hd5jo3K)
-Published by [Sover David](https://edabit.com/user/az4cHcNAEbzZwEdpR)
+Published by [Mubashir Hassan](https://edabit.com/user/T6iBEE2jp7f7iEF2P)
 
 bugs formatting interview strings noC#equivalent
 
