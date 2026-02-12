@@ -1,5 +1,5 @@
 # [Flip the int Boolean](https://edabit.com/challenge/L2vdn63Hwe7geoZQj)
-Published by [Someone1](https://edabit.com/user/bi7cvQ3sziZHxhXJa)
+Published by [Mubashir Hassan](https://edabit.com/user/T6iBEE2jp7f7iEF2P)
 
 bugs data_structures loops numbers
 
