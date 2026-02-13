@@ -25,4 +25,4 @@ The time complexity of `howManyStickers` is _O(1)_, or constant time. The functi
 ### Space Complexity:
 The space complexity is also _O(1)_. The function only requires space for the input parameter 𝑛 and the return value (an integer).
 
-![flowchart](https://lh3.googleusercontent.com/pw/AP1GczP-a9z0XWrhxAOpRenf5QGHxZdH8aL5Z_k3SMZ5IxUk8V2ZnAH_V4PcTd55IAN_Qw6OaWlBUuxsn3tYcQUCeyRfR4UoyJKskhMnrd0_6sdg1kRMpaob2lF5sX_o_Tpoibit4BjEVqDiU-eYOqEYIN-5=w458-h911-s-no-gm?authuser=0X)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOvMA4FeiSpK3UqnAS1XeWUvfLRBVP8QzZx5pr5R1l9-vIo02KNk6yqLeDx-djvyYhVhSs5rAJvcoKUJYt_HL4eUcejY_3aWesDIyQftuGCe7dpOhP87EdbGOGLgeH9z75mhvdyyg_pQk5DyS4qldsR=w458-h911-s-no-gm?authuser=0)
