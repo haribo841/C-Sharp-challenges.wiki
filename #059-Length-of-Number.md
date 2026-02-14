@@ -1,48 +1,43 @@
-# [Length of Number](https://edabit.com/challenge/52GYrbMJsMk3BrCeu)
-Published by [Someone1](https://edabit.com/user/bi7cvQ3sziZHxhXJa)
+# [Recursion: Length of a String](https://edabit.com/challenge/fqKzsrRhRMWM2TS6C)
+Published by [Bjarte](https://edabit.com/user/LLMLqdu88FJrqPENo)
 
-numbers
+language_fundamentals recursion strings
 
-Create a function that takes a number n and returns its length.
+Write a function that returns the length of a string. **Make your function recursive.**
 
-`Length(10) ➞ 2`
+`Length("apple") ➞ 5`
 
-`Length(5000) ➞ 4`
+`Length("make") ➞ 4`
 
-`Length(0) ➞ 1`
+`Length("a") ➞ 1`
 
-To calculate the length of a number 𝑛, the function might involve either:
-
-1. **Conversion to a string** and measuring the length of the string.
-
-2. **Mathematical calculation**, e.g., repeatedly dividing by 10 to count the number of digits.
+`Length("") ➞ 0`
 
 ### Time Complexity:
-**Approach 1: Using String Conversion**
-1. **String conversion** (`n.ToString()`): The time complexity of converting an integer to a string is _O(log n)_, where 𝑛 is the input number. This is because the number of digits in 𝑛 determines the number of iterations required to process each digit.
-2. **Length retrieval**: Retrieving the length of a string is _O(1)_.
-
-**Approach 2: Mathematical Calculation**
-1. **Division by 10**: The while loop runs ⌊log<sub>10</sub>(𝑛)⌋+1 times, as each division reduces 𝑛 by a factor of 10. Overall Time Complexity is _O(log n)_.
-
-**Approach 3: Using Logarithms**
-1. **Logarithm Calculation**: Calculating the base-10 logarithm of 𝑛 (`Math.Log10`) is a constant-time operation, as the logarithm is computed directly via hardware or optimized libraries.
-2. **Flooring and Adding**: These are basic arithmetic operations, which are also _O(1)_.
+Each call to `Length` makes a recursive call with a string one character shorter than the previous call. Therefore, the function makes 𝑛 recursive calls for a string of length 𝑛. The substring-recursive is _O(n²)_, the other recursive forms are _O(n)_.
 
 ### Space Complexity:
-**Approach 1: Using String Conversion**
-1. **String allocation**: Converting 𝑛 to a string requires _O(log n)_ space to store the string representation of the number.
-2. **Additional variables**: Constant space, _O(1)_.
+Each recursive call adds a new frame to the call stack. For a string of length 𝑛, there will be 𝑛 frames on the stack before reaching the base case, so the space complexity is the substring-recursive is _O(n²)_ (allocations) + _O(n)_ stack; index-recursive and non-tail recursive are _O(n)_ stack; tail-recursive is _O(n)_ stack in practice on .NET (because TCO is not guaranteed) but _O(1)_ stack if a runtime/JIT guaranteed tail-call elimination is applied.
 
-**Approach 2: Mathematical Calculation**
-1. **Additional variables**: Only constant space is used for the loop counter and intermediate calculations, so _O(1)_.
+Approach | Time | Aux. Space | Call-stack | Tail? | Allocations
+-- | -- | -- | -- | -- | --
+Substring recursive | O(n²) | O(n²) (peak) | O(n) | No | Yes (many strings)
+Index recursive (non-tail) | O(n) | O(1) heap, O(n) stack | O(n) | No | No
+Tail-recursive (accumulator) | O(n) | O(1) algorithmic; O(n) stack on .NET | O(n) (practical) | Yes (in shape) | No
+Duplicate non-tail | O(n) | O(1) heap, O(n) stack | O(n) | No | No
 
-**Approach 3: Using Logarithms**
-1. **Space for Variables**: Constant space is used for storing the absolute value of 𝑛, intermediate results, and the final result.
-2. **No Additional Storage**: Unlike string-based approaches, this does not allocate any extra memory for storing strings or iterating through digits.
+Substring recursive
 
-Approach 1![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:WY9SWc5l)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOQZo9Mh7lBDHBUwikExkdv-DjS9lbImvuvsdcyuGgzg1i475hqT74d_8Ic0SPyQXfLRnAZQhP-MRCJ2KL8qEkEqulCppa6JxD6s0OiDU-SR6dDYOt_ssxLWpgxUahBr0PXjgRhxXu0Wd9P1CzZhT8M=w362-h911-s-no-gm?authuser=0))
 
-Approach 2![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:rWQweVd3)
+Index recursive (non-tail)
 
-Approach 3![flowchart](https://diagrams.helpful.dev/d-r2/d-r2:usPAeUcA)
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOjMgnL86QhJ3Hhs96KOj09fdSvo_F6ZyjnETxv859FrW4gub3psiKGv0n7TwkbyBrEV3_BpThHxScdqcJ2NYoQXl35vwntvzfAihHnLXRQoUCOgTclWVFC-RhhJoBmJDibZdi8sUaclN7KtJ5Hcdid=w406-h911-s-no-gm?authuser=0)
+
+Tail-recursive (accumulator)
+
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczNSF96X3ffg5wTUsgsUr95r2xxzGoJGg2TP9wqVhz3O2xEWWm4K2ha-aNMpQ6l7uQzZCP6gFCyWiHoNkZ8oqFRG0Xxf0xXYL91YJtUy8o1cG8-i0IP8XnuAdfnVTyeD28q45riqt4BqpW_yVrxrQuyi=w552-h911-s-no-gm?authuser=0)
+
+Duplicate non-tail
+
+![flowchart](https://lh3.googleusercontent.com/pw/AP1GczP8dlDlMwXMpUGCjYRMM-uHRpX27--6dzo4sC-eZcJBtpDCqldBUsmya1CR7GhNSNOXMMRs0JxuhKILyVPOiOrgZ7M4nsBIAoVn3S3L0gkVcW6bZhJw3X7bG7yFGautUjMK_yneO1JfhCMLe-hrrU0o=w393-h911-s-no-gm?authuser=0)
