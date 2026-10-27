@@ -1,4 +1,46 @@
-# [Return Something to Me!](https://edabit.com/challenge/kcPbQts3m7Qb7Xvwe)
+# 011 Return Something to Me
+
+Write a function that returns the string "something" joined with a space " " and the given argument a.
+
+[Current solution](https://github.com/haribo841/C-Sharp-challenges/blob/main/Challenges/Edabit/0%20Very%20Easy/011%20Return%20Something%20to%20Me.cs) | [NUnit tests](https://github.com/haribo841/C-Sharp-challenges/blob/main/Tests/Edabit/0%20Very%20Easy/011%20Test.cs) | [Catalog](Home)
+
+## Current implementation
+
+The excerpt below is from `Program11`. The linked source file retains any required imports and benchmark classes.
+
+~~~csharp
+public class Program11
+{
+    public static string GiveMeSomething(string a) => "something " + a;
+}
+~~~
+
+## Tests
+
+Run this exercise's fixture from the repository root:
+
+~~~powershell
+dotnet test Tests/Tests.csproj --configuration Release --filter "FullyQualifiedName~Tests.Tests11"
+~~~
+
+Examples from the current NUnit fixture; see the linked test method for parameter names and assertions:
+
+~~~csharp
+[TestCase("a", "something a")]
+[TestCase("is cooking", "something is cooking")]
+[TestCase(" is cooking", "something  is cooking")]
+~~~
+
+The complete test file is linked above; the examples shown here are not a replacement for running the tests.
+
+## Original notes and diagrams
+
+<details>
+<summary>Preserved historical explanation and reference material</summary>
+
+These notes may describe older implementations, numbering, diagrams or timings. They were not re-benchmarked for this update. The current implementation and tests linked above are authoritative.
+
+## [Return Something to Me!](https://edabit.com/challenge/kcPbQts3m7Qb7Xvwe)
 Published by [Caleb Miller‮](https://edabit.com/user/2QziknsznNeMPRh3g)
 
 language_fundamentals strings
@@ -67,3 +109,5 @@ The function creates a new string to hold the result, which will have a length e
 * **Ratio:** Between **3.34 and 4.5**, making them significantly slower and more memory-intensive.
 
 ![flowchart](https://lh3.googleusercontent.com/pw/AP1GczMELGUFd2xjUBTmZPsEKBf5J4jb-mNgEhuL2oMpEIJiWUZrLot9AgEF2o7YgRrMSz88WB9U1OsmRDGFRATZqZh9DqtC8K-LIe_F2cI5H8-IURtQ1Rhoi_tEi95u3cbsfnWrg4tyhHesXfUrXN2u4CCR=w1267-h911-s-no-gm?authuser=4)
+
+</details>

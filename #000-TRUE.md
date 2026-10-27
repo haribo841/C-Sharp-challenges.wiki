@@ -1,4 +1,42 @@
-# [How Edabit Works](https://edabit.com/challenge/ErLPB5BcrE7yhHhKN)
+# 000 True
+
+Find the difference between the largest and smallest values in a nonempty integer array.
+
+[Current solution](https://github.com/haribo841/C-Sharp-challenges/blob/main/Challenges/Edabit/0%20Very%20Easy/000%20True.cs) | [NUnit tests](https://github.com/haribo841/C-Sharp-challenges/blob/main/Tests/Edabit/0%20Very%20Easy/000%20Test.cs) | [Catalog](Home)
+
+## Current implementation
+
+The excerpt below is from `Program`. The linked source file retains any required imports and benchmark classes.
+
+~~~csharp
+public class Program
+{
+    [MethodImpl(MethodImplOptions.AggressiveInlining)]
+    public static bool ReturnTrue() => true;
+    public static bool AlwaysTrue => true;
+    public static readonly bool trueField = true;
+    public const bool TrueConst = true;
+}
+~~~
+
+## Tests
+
+Run this exercise's fixture from the repository root:
+
+~~~powershell
+dotnet test Tests/Tests.csproj --configuration Release --filter "FullyQualifiedName~Tests.Test0"
+~~~
+
+The complete test file is linked above; the examples shown here are not a replacement for running the tests.
+
+## Original notes and diagrams
+
+<details>
+<summary>Preserved historical explanation and reference material</summary>
+
+These notes may describe older implementations, numbering, diagrams or timings. They were not re-benchmarked for this update. The current implementation and tests linked above are authoritative.
+
+## [How Edabit Works](https://edabit.com/challenge/ErLPB5BcrE7yhHhKN)
 Published by [Николай](https://edabit.com/user/5ANQoBhhGDbnZ4rAQ)
 
 language_fundamentals strings validation
@@ -49,3 +87,5 @@ mov eax, 1
 ret
 ```
 and sometimes even that is eliminated. All variants compile to equivalent machine code.
+
+</details>

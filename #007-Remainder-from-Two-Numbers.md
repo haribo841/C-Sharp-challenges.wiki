@@ -1,4 +1,47 @@
-# [Return the Remainder from Two Numbers](https://edabit.com/challenge/4p5WBxogs2ENAb4Wu)
+# 007 Remainder from Two Numbers
+
+Find the difference between the largest and smallest values in a nonempty integer array.
+
+[Current solution](https://github.com/haribo841/C-Sharp-challenges/blob/main/Challenges/Edabit/0%20Very%20Easy/007%20Remainder%20from%20Two%20Numbers.cs) | [NUnit tests](https://github.com/haribo841/C-Sharp-challenges/blob/main/Tests/Edabit/0%20Very%20Easy/007%20Test.cs) | [Catalog](Home)
+
+## Current implementation
+
+The excerpt below is from `Program7`. The linked source file retains any required imports and benchmark classes.
+
+~~~csharp
+public class Program7
+{
+    public static int Remainder(int x, int y) => x % y;
+}
+~~~
+
+## Tests
+
+Run this exercise's fixture from the repository root:
+
+~~~powershell
+dotnet test Tests/Tests.csproj --configuration Release --filter "FullyQualifiedName~Tests.Tests7"
+~~~
+
+Examples from the current NUnit fixture; see the linked test method for parameter names and assertions:
+
+~~~csharp
+[TestCase(7, 2, 1, TestName = "{0} divided by 2 should leave a remainder of {1}")]
+[TestCase(3, 4, 3, TestName = "{0} divided by 2 should leave a remainder of {1}")]
+[TestCase(-9, 45, -9, TestName = "{0} divided by 2 should leave a remainder of {1}")]
+[TestCase(5, 5, 0, TestName = "{0} divided by 2 should leave a remainder of {1}")]
+~~~
+
+The complete test file is linked above; the examples shown here are not a replacement for running the tests.
+
+## Original notes and diagrams
+
+<details>
+<summary>Preserved historical explanation and reference material</summary>
+
+These notes may describe older implementations, numbering, diagrams or timings. They were not re-benchmarked for this update. The current implementation and tests linked above are authoritative.
+
+## [Return the Remainder from Two Numbers](https://edabit.com/challenge/4p5WBxogs2ENAb4Wu)
 Published by [supafly](https://edabit.com/user/A9TzwKhGsRfk2D2sk)
 
 math numbers
@@ -30,3 +73,5 @@ The function only requires space to store the input parameters `x` and `y`, and 
 ![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOQE2psz0eNzmz-LH1zAmkgeVa1IbRCfHJNswMi0UoHfmV1Dkp5HEhmKjXQZhIkrSrGJThwGFW3em17Hcl_cIhJ4ysd5YjsjbIuru01egDksVvI4qR1QX_WlQLxx9O5Im2IPPH2cyWTsIxWl0bmFEn3=w1560-h782-s-no-gm?authuser=0)
 
 In C# the remainder has the **sign of the dividend**.
+
+</details>

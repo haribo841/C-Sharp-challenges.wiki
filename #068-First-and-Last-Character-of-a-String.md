@@ -1,4 +1,55 @@
-# [Concatenating First and Last Character of a String](https://edabit.com/challenge/ZepSgKMRwr8cGxMxf)
+# 068 First and Last Character of a String
+
+Create a function that takes a string and returns the concatenated first and last character.
+
+[Current solution](https://github.com/haribo841/C-Sharp-challenges/blob/main/Challenges/Edabit/0%20Very%20Easy/068%20First%20and%20Last%20Character%20of%20a%20String.cs) | [NUnit tests](https://github.com/haribo841/C-Sharp-challenges/blob/main/Tests/Edabit/0%20Very%20Easy/068%20Test.cs) | [Catalog](Home)
+
+## Current implementation
+
+The excerpt below is from `Program68`. The linked source file retains any required imports and benchmark classes.
+
+~~~csharp
+public class Program68
+{
+    public static string FirstLast(string str)
+    {
+        Span<char> buffer = stackalloc char[2]; // Allocate on the stack
+        buffer[0] = str[0];
+        buffer[1] = str[^1];
+        return new string(buffer);
+    }
+}
+~~~
+
+## Tests
+
+Run this exercise's fixture from the repository root:
+
+~~~powershell
+dotnet test Tests/Tests.csproj --configuration Release --filter "FullyQualifiedName~Tests.Tests68"
+~~~
+
+Examples from the current NUnit fixture; see the linked test method for parameter names and assertions:
+
+~~~csharp
+[TestCase("forza", "fa")]
+[TestCase("kali", "ki")]
+[TestCase("always", "as")]
+[TestCase("love", "le")]
+[TestCase("supernatural", "sl")]
+[TestCase("edabit", "et")]
+~~~
+
+The complete test file is linked above; the examples shown here are not a replacement for running the tests.
+
+## Original notes and diagrams
+
+<details>
+<summary>Preserved historical explanation and reference material</summary>
+
+These notes may describe older implementations, numbering, diagrams or timings. They were not re-benchmarked for this update. The current implementation and tests linked above are authoritative.
+
+## [Concatenating First and Last Character of a String](https://edabit.com/challenge/ZepSgKMRwr8cGxMxf)
 Published by [Nomore](https://edabit.com/user/p6ESyNjSyY6QbwMDW)
 
 language_fundamentals strings
@@ -70,3 +121,5 @@ Concatenation:
 Format:
 
 ![flowchart](https://lh3.googleusercontent.com/pw/AP1GczOn1ORPfoOVES_uj6rgd2jc4U7khxloFRA82CK1riUJONeJZ1-p-fyTjkk5yY7Sh9V2LbJYzxG9c9y8GT8DDs1Iod39Ro5lFiro7Zwsna8I2_kfokHIDb7qQoQ2V59af0hxxb0XLwCgEOQldiu5Hgae=w1560-h782-s-no-gm?authuser=4)
+
+</details>
