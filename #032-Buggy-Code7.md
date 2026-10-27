@@ -9,7 +9,7 @@ Fix the code in the code tab to pass this challenge (only syntax errors).
 The excerpt below is from `Program32`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program32
+public static class Program32
 {
     public static (int, int) Swap(int a, int b)
     {

@@ -9,7 +9,7 @@ Create a function that takes an array of numbers and returns an array where each
 The excerpt below is from `Program163`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program163
+public static class Program163
 {
     public static double[] CumulativeSum(double[] arr)
     {

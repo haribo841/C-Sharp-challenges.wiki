@@ -9,7 +9,7 @@ Create a function that takes a word and returns true if the word has two consecu
 The excerpt below is from `Program130`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program130
+public static class Program130
 {
     public static bool DoubleLetters(string word)
     {

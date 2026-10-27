@@ -9,7 +9,7 @@ Create a function that takes an array of strings and returns the words that are 
 The excerpt below is from `Program139`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program139
+public static class Program139
 {
     public static string[] IsFourLetters(string[] arr)
     {

@@ -9,13 +9,11 @@ An overlapped clap is a clap which starts but doesn't finish, as in "ClaClap" (t
 The excerpt below is from `Program116`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program116
+public static class Program116
 {
     public static int CountClaps(string txt)
     {
-        int count = 0;
-        foreach (char c in txt) { if (c == 'C') count++; }
-        return count;
+        return txt.Count(character => character == 'C');
     }
 }
 ~~~

@@ -9,7 +9,7 @@ Create a function that takes two numbers as arguments (num, length) and returns 
 The excerpt below is from `Program165`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program165
+public static class Program165
 {
     public static int[] ArrayOfMultiples(int num, int length)
     {

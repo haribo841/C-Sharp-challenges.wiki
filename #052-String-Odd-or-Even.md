@@ -9,7 +9,7 @@ Given a string, return true if its length is even or false if the length is odd.
 The excerpt below is from `Program52`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program52
+public static class Program52
 {
     public static bool OddOrEven(string word) => word.Length % 2 == 0;
 }

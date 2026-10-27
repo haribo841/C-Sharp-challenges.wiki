@@ -9,7 +9,7 @@ Emmy has written a function that returns a greeting to users. However, she's in 
 The excerpt below is from `Program29`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program29
+public static class Program29
 {
     public static string Greeting(string name)
     {

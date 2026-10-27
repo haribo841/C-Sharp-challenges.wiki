@@ -9,7 +9,7 @@ Create a function that returns how many possible arrangements can come from a ce
 The excerpt below is from `Program75`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program75
+public static class Program75
 {
     public static int PosCom(int n) => 1 << n;
 }

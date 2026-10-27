@@ -9,7 +9,7 @@ Smash factor is a term in golf that relates to the amount of energy transferred 
 The excerpt below is from `Program88`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program88
+public static class Program88
 {
     public static double SmashFactor(double a, double b) => Math.Round(a / b, 2);
 }

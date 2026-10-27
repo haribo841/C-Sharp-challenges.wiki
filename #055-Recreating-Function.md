@@ -9,7 +9,7 @@ The Math.Abs() function returns the absolute value of a number. This means that 
 The excerpt below is from `Program55`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program55
+public static class Program55
 {
     public static int Absolute(int num) => (num ^ (num >> 31)) - (num >> 31);
 }

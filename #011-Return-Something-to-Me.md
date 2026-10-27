@@ -9,7 +9,7 @@ Write a function that returns the string "something" joined with a space " " and
 The excerpt below is from `Program11`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program11
+public static class Program11
 {
     public static string GiveMeSomething(string a) => "something " + a;
 }

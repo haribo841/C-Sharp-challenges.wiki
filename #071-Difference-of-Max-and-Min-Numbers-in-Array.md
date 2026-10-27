@@ -15,7 +15,7 @@ The delegated scan rejects `null` and empty arrays and throws `OverflowException
 The excerpt below is from `Program71`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program71
+public static class Program71
 {
     public static int DifferenceMaxMin(int[] arr) => Program60.Diff(arr);
 }

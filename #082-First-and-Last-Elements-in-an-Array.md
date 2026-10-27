@@ -9,7 +9,7 @@ Create a function that takes an array of values and returns the first and last v
 The excerpt below is from `Program82`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program82
+public static class Program82
 {
     public static object[] FirstLast(object[] values)
     {

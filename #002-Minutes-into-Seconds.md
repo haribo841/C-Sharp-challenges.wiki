@@ -9,7 +9,7 @@ Write a function that takes an integer minutes and converts it to seconds.
 The excerpt below is from `Program2`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program2
+public static class Program2
 {
     public static int Convert(int minutes) => minutes * 60;
 }

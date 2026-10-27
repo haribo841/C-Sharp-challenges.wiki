@@ -9,7 +9,7 @@ Create a function that takes a two-digit number and determines if it's the large
 The excerpt below is from `Program157`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program157
+public static class Program157
 {
     public static bool LargestSwap(int num)
     {

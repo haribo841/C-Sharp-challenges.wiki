@@ -9,7 +9,7 @@ Create a function that takes a string and returns the concatenated first and las
 The excerpt below is from `Program68`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program68
+public static class Program68
 {
     public static string FirstLast(string str)
     {

@@ -9,7 +9,7 @@ Write a method to check if an array contains a particular number.
 The excerpt below is from `Program79`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program79
+public static class Program79
 {
     public static bool Check(int[] arr, int el)
     {

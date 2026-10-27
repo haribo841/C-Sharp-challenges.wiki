@@ -13,7 +13,7 @@ Accumulate decimal digits from left to right. This exercise's implementation ass
 The excerpt below is from `Program168`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program168
+public static class Program168
 {
     public static int StringInt(string txt)
     {

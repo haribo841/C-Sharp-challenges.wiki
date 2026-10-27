@@ -13,7 +13,7 @@ Remove duplicate numeric values and sort the remaining values directly. Avoid co
 The excerpt below is from `Program158`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program158
+public static class Program158
 {
     public static double[] UniqueSort(double[] arr)
     {

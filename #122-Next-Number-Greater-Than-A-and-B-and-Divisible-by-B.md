@@ -9,7 +9,7 @@ You are given two numbers a and b. Create a function that returns the next numbe
 The excerpt below is from `Program122`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program122
+public static class Program122
 {
     public static int DivisibleByB(int a, int b)
     {

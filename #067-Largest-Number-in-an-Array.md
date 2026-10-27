@@ -9,7 +9,7 @@ Create a function that takes an array of numbers. Return the largest number in t
 The excerpt below is from `Program67`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program67
+public static class Program67
 {
     public static int FindLargestNum(int[] arr)
     {

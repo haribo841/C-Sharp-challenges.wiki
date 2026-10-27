@@ -9,7 +9,7 @@ Create a function that takes a name and returns a greeting in the form of a stri
 The excerpt below is from `Program20`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program20
+public static class Program20
 {
     public static string HelloName(string name) => $"Hello {name}!";
 }

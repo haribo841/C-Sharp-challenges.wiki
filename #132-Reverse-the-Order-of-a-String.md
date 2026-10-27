@@ -9,7 +9,7 @@ Create a function that takes a string as its argument and returns the string in 
 The excerpt below is from `Program132`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program132
+public static class Program132
 {
     public static string Reverse(string str)
     {

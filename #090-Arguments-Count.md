@@ -9,7 +9,7 @@ Create a method that returns the number of arguments it was called with.
 The excerpt below is from `Program90`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program90
+public static class Program90
 {
     public static int NumArgs(params object[] p) => p.Length;
 }

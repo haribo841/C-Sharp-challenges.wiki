@@ -9,7 +9,7 @@ Create a function that takes a string and returns the number (count) of vowels c
 The excerpt below is from `Program110`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program110
+public static class Program110
 {
     public static int CountVowels(string str)
     {

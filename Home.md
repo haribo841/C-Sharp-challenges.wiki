@@ -1,6 +1,6 @@
 # C# challenge catalog
 
-One current page for each of the 174 numbered Edabit solutions, plus two Advent of Code solution files. Each page links its current implementation and NUnit fixture.
+A current page for each of the 174 numbered Edabit solutions, two Advent of Code solution files and two shared mathematics samples. Each page links its current implementation and NUnit fixture.
 
 The repository source filenames define the numbering. Seven earlier tasks retained during renumbering are now 167 through 173; their test files and wiki entries use the same new numbers.
 
@@ -196,4 +196,8 @@ The repository source filenames define the numbering. Seven earlier tasks retain
 
 ## Reading the notes
 
+The shared mathematics samples are [Fibonacci](Fibonacci) and [integer powers](Power).
+
 Current code and test links appear before preserved historical explanations. Historical diagrams and performance claims are retained as reference, not as new benchmark results. The exact source and test files are the behavior record for each exercise.
+
+Additional edge cases are covered by the [cross-cutting regression tests](https://github.com/haribo841/C-Sharp-challenges/blob/main/Tests/SonarRegressionTests.cs). Historical alternatives removed from compiled C# are retained in the [implementation-notes archive](https://github.com/haribo841/C-Sharp-challenges/blob/main/docs/archive/commented-code-2026-10-27.md).

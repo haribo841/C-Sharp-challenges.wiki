@@ -9,9 +9,9 @@ Create a recursive function that takes two parameters and repeats the string n n
 The excerpt below is from `Program124`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program124
+public static class Program124
 {
-    public static string Repetition(string txt, int n) => n == 0 ? "" : txt + Repetition(txt, --n);
+    public static string Repetition(string txt, int n) => n == 0 ? "" : txt + Repetition(txt, n - 1);
 }
 ~~~
 

@@ -9,7 +9,7 @@ Create a function that calculates the chance of being an imposter. The formula f
 The excerpt below is from `Program148`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program148
+public static class Program148
 {
     public static string ImposterFormula(int i, int p) => $"{Math.Round(100 * ((double)i / p))}%";
 }

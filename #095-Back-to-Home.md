@@ -9,7 +9,7 @@ You have started your journey from home. Given a string of directions (N=North, 
 The excerpt below is from `Program95`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program95
+public static class Program95
 {
     public static bool BackToHome(string d)
     {

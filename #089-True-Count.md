@@ -9,7 +9,7 @@ Create a function which returns the number of true values there are in an array.
 The excerpt below is from `Program89`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program89
+public static class Program89
 {
     public static int CountTrue(bool[] arr)=>arr.AsParallel().Count(value => value);
 }

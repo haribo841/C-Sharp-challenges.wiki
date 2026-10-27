@@ -9,7 +9,7 @@ Create a function that takes an array of numbers and returns the mean (average) 
 The excerpt below is from `Program138`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program138
+public static class Program138
 {
     public static double Mean(int[] arr) => Math.Round(arr.Average(), 2);
 }

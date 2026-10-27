@@ -9,7 +9,7 @@ Create a function that takes a word and returns the new word without including t
 The excerpt below is from `Program15`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program15
+public static class Program15
 {
     public static string NewWord(string str) => str[1..];
 }

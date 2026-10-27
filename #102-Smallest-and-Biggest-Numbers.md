@@ -9,7 +9,7 @@ Create a function that takes an array of numbers and return both the minimum and
 The excerpt below is from `Program102`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program102
+public static class Program102
 {
     public static double[] FindMinMax(double[] values)
     {

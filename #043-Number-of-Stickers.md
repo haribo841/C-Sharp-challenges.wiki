@@ -9,7 +9,7 @@ Given a Rubik's Cube with a side length of n, return the number of individual st
 The excerpt below is from `Program43`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program43
+public static class Program43
 {
     public static int HowManyStickers(int n) => 6 * n * n;
 }

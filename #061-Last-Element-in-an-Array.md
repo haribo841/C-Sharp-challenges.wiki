@@ -9,7 +9,7 @@ Create a function that accepts an array and returns the last item in the array. 
 The excerpt below is from `Program61`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program61
+public static class Program61
 {
     public static object GetLastItem(object[] arr) => arr[^1];
 }

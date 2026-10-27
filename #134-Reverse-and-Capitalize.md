@@ -9,9 +9,9 @@ Create a function that takes a string of lowercase characters and returns that s
 The excerpt below is from `Program134`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program134
+public static class Program134
 {
-    public static string ReverseCapitalize(string str) => Program132.Reverse(str.ToUpper());//Invariant());
+    public static string ReverseCapitalize(string str) => Program132.Reverse(str.ToUpper());
 }
 ~~~
 

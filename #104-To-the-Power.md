@@ -9,7 +9,7 @@ Create a function that takes a base number and an exponent number and returns th
 The excerpt below is from `Program104`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program104
+public static class Program104
 {
     public static long CalculateExponent(long number, long exponent)
     {

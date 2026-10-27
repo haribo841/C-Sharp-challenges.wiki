@@ -9,7 +9,7 @@ Create a function that takes the number of wins, draws and losses and calculates
 The excerpt below is from `Program22`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program22
+public static class Program22
 {
 #pragma warning disable IDE0060 // Remove unused parameter
     public static int FootballPoints(int wins, int draws, int losses) => wins * 3 + draws;

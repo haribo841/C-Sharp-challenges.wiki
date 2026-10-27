@@ -9,9 +9,18 @@ Create a function that takes a number as an argument and returns "Fizz", "Buzz" 
 The excerpt below is from `Program121`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program121
+public static class Program121
 {
-    public static string FizzBuzz(int n) => n % 3 == 0 && n % 5 == 0 ? "FizzBuzz" : n % 5 == 0 ? "Buzz" : n % 3 == 0 ? "Fizz" : n.ToString();
+    public static string FizzBuzz(int n)
+    {
+        if (n % 15 == 0)
+            return "FizzBuzz";
+        if (n % 5 == 0)
+            return "Buzz";
+        if (n % 3 == 0)
+            return "Fizz";
+        return n.ToString();
+    }
 }
 ~~~
 

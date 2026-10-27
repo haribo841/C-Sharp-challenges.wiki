@@ -9,7 +9,7 @@ Create a function that returns the selected filename from a path. Include the ex
 The excerpt below is from `Program127`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program127
+public static class Program127
 {
     public static string GetFilename(string path)
     {

@@ -9,7 +9,7 @@ Write a function to reverse an array.
 The excerpt below is from `Program81`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program81
+public static class Program81
 {
     public static int[] Reverse(int[] arr)
     {

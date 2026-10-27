@@ -13,7 +13,7 @@ Repeatedly divide the signed integer by ten, counting at least one digit. This a
 The excerpt below is from `Program77`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program77
+public static class Program77
 {
     public static int FindDigitAmount(int num)
     {

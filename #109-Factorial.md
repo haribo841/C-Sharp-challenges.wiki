@@ -9,7 +9,7 @@ Create a function that takes an integer and returns the factorial of that intege
 The excerpt below is from `Program109`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program109
+public static class Program109
 {
     public static int Factorial(int num)
     {

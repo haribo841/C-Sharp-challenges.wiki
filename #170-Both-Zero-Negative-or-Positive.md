@@ -13,7 +13,7 @@ Accept two negative values, two positive values, or two zero values. Values on o
 The excerpt below is from `Program170`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program170
+public static class Program170
 {
     public static bool Both(int n1, int n2) => n1 < 0 && n2 < 0 || n1 == 0 && n2 == 0 || n1 > 0 && n2 > 0;
 }

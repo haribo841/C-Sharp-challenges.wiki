@@ -9,7 +9,7 @@ Create a function that repeats each character in a string n times.
 The excerpt below is from `Program136`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program136
+public static class Program136
 {
     public static string Repeat(string str, int num)
     {

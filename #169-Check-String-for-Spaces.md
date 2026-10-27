@@ -13,18 +13,11 @@ Look for the literal space character. This is deliberately not a test for every 
 The excerpt below is from `Program169`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program169
+public static class Program169
 {
     public static bool HasSpaces(string str)
     {
-        foreach (char c in str)
-        {
-            if (c == ' ')
-            {
-                return true;
-            }
-        }
-        return false;
+        return str.Contains(' ');
     }
 }
 ~~~

@@ -9,7 +9,7 @@ Given a string, create a function to reverse the case. All lower-cased letters s
 The excerpt below is from `Program164`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program164
+public static class Program164
 {
     public static string ReverseCase(string str)
     {

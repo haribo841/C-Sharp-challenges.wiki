@@ -189,3 +189,8 @@
 
 - [2023: Day 01](Advent-of-Code-2023-Day-01)
 - [2024: Day 01](Advent-of-Code-2024-Day-01)
+
+## Shared mathematics samples
+
+- [Fibonacci](Fibonacci)
+- [Integer powers](Power)

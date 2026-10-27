@@ -9,12 +9,12 @@ Create a function that replaces all the vowels in a string with a specified char
 The excerpt below is from `Program152`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program152
+public static class Program152
 {
     public static string ReplaceVowels(string str, string ch)
     {
         string pattern = "[aeiouy]";
-        Regex regex = new Regex(pattern);
+        Regex regex = new Regex(pattern, RegexOptions.None, TimeSpan.FromSeconds(1));
         return regex.Replace(str, ch);
     }
 }

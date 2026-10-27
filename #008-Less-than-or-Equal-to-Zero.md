@@ -9,7 +9,7 @@ Create a function that takes a number as its only argument and returns true if i
 The excerpt below is from `Program8`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program8
+public static class Program8
 {
     public static bool LessThanOrEqualToZero(double a) => a <= 0;
 }

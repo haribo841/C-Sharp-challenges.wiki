@@ -9,7 +9,7 @@ Create a function that takes the number of wins, draws and losses and calculates
 The excerpt below is from `Program25`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program25
+public static class Program25
 {
     public static string Has_bugs(bool buggy_code)
     {

@@ -9,7 +9,7 @@ Create a function that takes a whole number as input and returns the shape with 
 The excerpt below is from `Program118`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program118
+public static class Program118
 {
     public static string NSidedShape(int n) => n switch
     {

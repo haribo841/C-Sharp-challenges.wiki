@@ -9,7 +9,7 @@ Create a function that returns true if an input string contains only uppercase o
 The excerpt below is from `Program114`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program114
+public static class Program114
 {
     public static bool SameCase(string str) => str is string input && (input.Length == input.Count(char.IsUpper) || input.Length == input.Count(char.IsLower));
 }

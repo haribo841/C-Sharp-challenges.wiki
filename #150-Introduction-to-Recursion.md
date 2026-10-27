@@ -9,9 +9,9 @@ The recursive function for this challenge should return the factorial of an inpu
 The excerpt below is from `Program150`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program150
+public static class Program150
 {
-    public static int Factorial(int num) => num > 1 ? num * Factorial(--num) : +1;
+    public static int Factorial(int num) => num > 1 ? num * Factorial(num - 1) : 1;
 }
 ~~~
 

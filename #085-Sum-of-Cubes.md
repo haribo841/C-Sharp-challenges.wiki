@@ -9,7 +9,7 @@ Create a function that takes in an array of numbers and returns the sum of its c
 The excerpt below is from `Program85`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program85
+public static class Program85
 {
     public static int CubesSum(int[] nums_arr) => nums_arr.Sum(num => num * num * num);
 }

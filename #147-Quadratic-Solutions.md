@@ -9,9 +9,15 @@ A quadratic equation a x^2 + b x + c = 0 has either 0, 1, or 2 distinct solution
 The excerpt below is from `Program147`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program147
+public static class Program147
 {
-    public static int Solutions(int a, int b, int c) => b * b - 4 * a * c < 0 ? 0 : b * b - 4 * a * c == 0 ? 1 : 2;
+    public static int Solutions(int a, int b, int c)
+    {
+        decimal discriminant = (decimal)b * b - 4m * a * c;
+        if (discriminant < 0)
+            return 0;
+        return discriminant == 0 ? 1 : 2;
+    }
 }
 ~~~
 

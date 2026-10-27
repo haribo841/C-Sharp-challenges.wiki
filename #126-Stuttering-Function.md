@@ -9,7 +9,7 @@ Write a function that stutters a word as if someone is struggling to read it. Th
 The excerpt below is from `Program126`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program126
+public static class Program126
 {
     public static string Stutter(string word)
     {

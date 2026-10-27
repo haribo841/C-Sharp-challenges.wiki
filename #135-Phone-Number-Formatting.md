@@ -9,7 +9,7 @@ Create a function that takes an array of 10 numbers (between 0 and 9) and return
 The excerpt below is from `Program135`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program135
+public static class Program135
 {
     public static string FormatPhoneNumber(int[] numbers) =>
        $"({numbers[0]}{numbers[1]}{numbers[2]}) " +

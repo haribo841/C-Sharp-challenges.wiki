@@ -9,7 +9,7 @@ Write a function that takes two numbers and returns if they should be added, sub
 The excerpt below is from `Program63`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program63
+public static class Program63
 {
     public static string Operation(int num1, int num2) => 24 switch
     {

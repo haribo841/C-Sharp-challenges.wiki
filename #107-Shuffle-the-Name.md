@@ -9,7 +9,7 @@ Create a function that accepts a string (of a person's first and last name) and 
 The excerpt below is from `Program107`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program107
+public static class Program107
 {
     public static string NameShuffle(string str)
     {

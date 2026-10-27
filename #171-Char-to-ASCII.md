@@ -13,7 +13,7 @@ Convert the input character to its integer character code. The supplied ASCII ex
 The excerpt below is from `Program171`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program171
+public static class Program171
 {
     public static int CharToASCII(char ch) => ch;
 }

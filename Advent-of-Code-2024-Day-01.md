@@ -7,7 +7,7 @@ Process the two location lists. Part one compares their sorted values; part two 
 ## Current implementation
 
 ~~~csharp
-public class A2401
+public static class A2401
 {
     public static int DayOne(string filePath)
     {
@@ -116,7 +116,7 @@ public class A2401
             while (leftList.Count > 0)
             {
                 leftNumber = leftList[0];
-                score = leftNumber * rightList.Where(x => x == leftNumber).Count();
+                score = leftNumber * rightList.Count(x => x == leftNumber);
                 totalSum += score;
                 leftList.RemoveAt(0);
             }

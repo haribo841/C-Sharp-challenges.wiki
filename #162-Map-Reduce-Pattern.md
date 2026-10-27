@@ -9,10 +9,10 @@ You will be implementing a basic case of the map-reduce pattern in programming. 
 The excerpt below is from `Program162`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program162
+public static class Program162
 {
-    public static double Magnitude(int[] arr)// => Math.Sqrt(arr.Sum(num => num * num));
-                                             //Math.Sqrt(arr.Select(num => num * num).Sum());
+    public static double Magnitude(int[] arr)
+
     {
         double squaredSum = arr
             .Select(x => Math.Pow(x, 2))

@@ -9,7 +9,7 @@ Write a function that validates whether two strings are identical and make it ca
 The excerpt below is from `Program70`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program70
+public static class Program70
 {
     public static bool Match(string s1, string s2) => s1.ToLower() == s2.ToLower();
 }

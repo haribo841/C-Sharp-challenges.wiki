@@ -9,7 +9,7 @@ Create a function that takes two integers and checks if they are equal.
 The excerpt below is from `Program10`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program10
+public static class Program10
 {
     public static bool IsEqual(int num1, int num2) => num1 == num2;
 }

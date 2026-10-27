@@ -9,7 +9,7 @@ Create a function that takes an array of parallel resistance values, and calcula
 The excerpt below is from `Program115`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program115
+public static class Program115
 {
     public static double ParallelResistance(double[] arr)
     {

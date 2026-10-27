@@ -9,7 +9,7 @@ Create a function that takes voltage and current and returns the calculated powe
 The excerpt below is from `Program4`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program4
+public static class Program4
 {
     public static int CircuitPower(int voltage, int current) => voltage * current;
 }

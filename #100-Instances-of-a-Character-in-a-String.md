@@ -9,7 +9,7 @@ Create a function that takes a character and a string as arguments and returns t
 The excerpt below is from `Program100`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program100
+public static class Program100
 {
     public static int CharCount(char myChar, string str) => str.Count(c => c == myChar);
 }

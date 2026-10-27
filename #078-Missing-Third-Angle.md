@@ -9,9 +9,17 @@ You are given 2 out of 3 angles in a triangle, in degrees. Write a function that
 The excerpt below is from `Program78`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program78
+public static class Program78
 {
-    public static string MissingAngle(int angle1, int angle2) => 180 - (angle1 + angle2) < 90 ? "acute" : 180 - (angle1 + angle2) > 90 ? "obtuse" : "right";
+    public static string MissingAngle(int angle1, int angle2)
+    {
+        int missing = 180 - (angle1 + angle2);
+        if (missing < 90)
+            return "acute";
+        if (missing > 90)
+            return "obtuse";
+        return "right";
+    }
 }
 ~~~
 

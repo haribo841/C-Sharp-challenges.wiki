@@ -9,7 +9,7 @@ Create a function that flips M's to W's (all uppercase).
 The excerpt below is from `Program87`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program87
+public static class Program87
 {
     public static string Wumbo(string words) => words.Replace('M', 'W');
 }

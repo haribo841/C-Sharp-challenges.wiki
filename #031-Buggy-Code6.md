@@ -9,23 +9,11 @@ Fix the code in the code tab to pass this challenge (only syntax errors).
 The excerpt below is from `Program31`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program31
+public static class Program31
 {
     public static string RemoveNumbers(string str)
     {
-        var result = new StringBuilder();
-
-        foreach (var i in str)
-        {
-#pragma warning disable IDE0078 // Use pattern matching
-            if (i < '0' || i > '9')
-            {
-                result.Append(i);
-            }
-#pragma warning restore IDE0078 // Use pattern matching
-        }
-
-        return result.ToString();
+        return new string(str.Where(character => character is < '0' or > '9').ToArray());
     }
 }
 ~~~

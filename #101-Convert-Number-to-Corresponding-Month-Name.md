@@ -9,7 +9,7 @@ Create a function that takes a number (from 1 to 12) and returns its correspondi
 The excerpt below is from `Program101`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program101
+public static class Program101
 {
     public static string MonthName(int num) => num is >= 1 and <= 12 ? CultureInfo.InvariantCulture.DateTimeFormat.GetMonthName(num) : "none";
 }

@@ -9,7 +9,7 @@ Create a function that takes an integer and returns true if it's divisible by 10
 The excerpt below is from `Program41`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program41
+public static class Program41
 {
     public static bool Divisible(int number) => number % 100 == 0;
 }

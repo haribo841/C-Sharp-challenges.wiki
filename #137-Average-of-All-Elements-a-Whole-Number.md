@@ -9,7 +9,7 @@ Create a function that takes an array as an argument and returns true or false d
 The excerpt below is from `Program137`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program137
+public static class Program137
 {
     public static bool IsAvgWhole(int[] arr) => arr.Sum() % arr.Length == 0;
 }

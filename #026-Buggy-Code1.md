@@ -9,7 +9,7 @@ Fix the code in the code tab to pass this challenge (only syntax errors).
 The excerpt below is from `Program26`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program26
+public static class Program26
 {
     public static int Cubes(int a)
     {

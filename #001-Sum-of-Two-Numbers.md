@@ -9,7 +9,7 @@ Create a function that takes two numbers as arguments and returns their sum.
 The excerpt below is from `Program1`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program1
+public static class Program1
 {
     public static int Sum(int a, int b) => a + b;
 }

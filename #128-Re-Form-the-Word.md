@@ -9,13 +9,13 @@ A word has been split into a left part and a right part. Re-form the word by add
 The excerpt below is from `Program128`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program128
+public static class Program128
 {
     public static string GetWord(string left, string right)
     {
         StringBuilder result = new(left.Length + right.Length + 1);
         result.Append(char.ToUpper(left[0]));
-        result.Append(left.AsSpan(1));//result.Append(left[1..]);
+        result.Append(left.AsSpan(1));
         result.Append(right);
         return result.ToString();
     }

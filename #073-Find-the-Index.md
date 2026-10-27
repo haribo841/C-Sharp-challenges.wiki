@@ -9,7 +9,7 @@ Create a function that finds the index of a given item.
 The excerpt below is from `Program73`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program73
+public static class Program73
 {
     public static int Search(int[] arr, int item)
     {

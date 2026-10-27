@@ -9,24 +9,16 @@ Create a function that takes a string and returns a new string with all vowels r
 The excerpt below is from `Program160`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program160
+public static class Program160
 {
-    public static string RemoveVowels(string str)// => Regex.Replace(str, "[aeiouAEIOU]", "");
+    public static string RemoveVowels(string str)
     {
-        // Create a variable to store the result
-        string result = "";
-
-        foreach (char c in str)
+        var result = new StringBuilder();
+        foreach (char c in str.Where(character => !"aeiouAEIOU".Contains(character)))
         {
-            // Check if the character is not a vowel
-            if (!"aeiouAEIOU".Contains(c))
-            {
-                // Append the character to the result string
-                result += c;
-            }
+            result.Append(c);
         }
-
-        return result;
+        return result.ToString();
     }
 }
 ~~~

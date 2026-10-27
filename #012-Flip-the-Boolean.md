@@ -9,7 +9,7 @@ Create a function that reverses a boolean value.
 The excerpt below is from `Program12`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program12
+public static class Program12
 {
     public static bool Reverse(bool boolean) => !boolean;
 }

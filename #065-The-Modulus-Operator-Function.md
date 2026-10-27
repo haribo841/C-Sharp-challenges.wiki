@@ -9,7 +9,7 @@ Create a function that will work as the modulus operator % without using the mod
 The excerpt below is from `Program65`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program65
+public static class Program65
 {
     public static int Mod(int a, int b) => a - b * (a / b);
 }

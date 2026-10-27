@@ -9,7 +9,7 @@ Write a function that takes two integers (hours, minutes), converts them to seco
 The excerpt below is from `Program24`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program24
+public static class Program24
 {
     public static int Convert(int hours, int minutes) => (hours * 60 + minutes) * 60;
 }

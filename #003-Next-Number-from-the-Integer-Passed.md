@@ -9,7 +9,7 @@ Create a function that takes a number as an argument, increments the number by +
 The excerpt below is from `Program3`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program3
+public static class Program3
 {
     public static int Addition(int num) => num + 1;
 }

@@ -9,7 +9,7 @@ Create a function that takes 3 numbers: a, b, c and returns true if the last dig
 The excerpt below is from `Program146`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program146
+public static class Program146
 {
     public static bool LastDig(int a, int b, int c) => a % 10 * b % 10 % 10 == c % 10;
 }

@@ -9,11 +9,10 @@ Write a function that removes any non-letters from a string, returning a well-kn
 The excerpt below is from `Program161`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program161
+public static class Program161
 {
-    public static string LettersOnly(string str)// => Regex.Replace(str, "[\\W\\d_]", "");
-                                                //=> new string (str.Where(char.IsLetter).ToArray());
-                                                //=> Regex.Replace(str, "[^a-zA-Z]", "");
+    public static string LettersOnly(string str)
+
     {
         int c = 0;
         char[] b = new char[str.Length]; // Changed Char to char for consistency

@@ -9,15 +9,11 @@ Create a function which validates whether a bridge is safe to walk on (i.e. has 
 The excerpt below is from `Program57`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program57
+public static class Program57
 {
     public static bool IsSafeBridge(string str)
     {
-        foreach (char c in str)
-        {
-            if (c == ' ') return false;
-        }
-        return true;
+        return !str.Contains(' ');
     }
 }
 ~~~

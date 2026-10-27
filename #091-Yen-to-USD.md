@@ -9,7 +9,7 @@ Create a function that can turn JPY (Japanese yen) to USD (American dollar).
 The excerpt below is from `Program91`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program91
+public static class Program91
 {
     public static double YenToUsd(int yen) => (double)(int)(yen / 107.5 * 100 + 0.5) / 100;
 }

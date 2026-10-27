@@ -9,7 +9,7 @@ Create a function that takes three integer arguments (a, b, c) and returns the a
 The excerpt below is from `Program154`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program154
+public static class Program154
 {
     public static int Equal(int a, int b, int c)
     {

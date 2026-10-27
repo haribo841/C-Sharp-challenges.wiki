@@ -9,7 +9,7 @@ Create a function that takes a string, checks if it has the same number of x's a
 The excerpt below is from `Program140`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program140
+public static class Program140
 {
     public static bool XO(string str)
     {

@@ -9,7 +9,7 @@ Write a function that takes three string arguments (first, last, and word) retur
 The excerpt below is from `Program153`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program153
+public static class Program153
 {
     public static bool IsBetween(string first, string last, string word)
     {

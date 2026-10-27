@@ -9,7 +9,7 @@ Given an n-sided regular polygon n, return the total sum of internal angles (in 
 The excerpt below is from `Program14`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program14
+public static class Program14
 {
     public static int SumPolygon(int num) => (num - 2) * 180;
 }

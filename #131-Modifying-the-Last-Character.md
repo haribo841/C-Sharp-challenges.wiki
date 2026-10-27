@@ -9,7 +9,7 @@ Create a function which makes the last character of a string repeat n number of 
 The excerpt below is from `Program131`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program131
+public static class Program131
 {
     public static string ModifyLast(string str, int n)
     {

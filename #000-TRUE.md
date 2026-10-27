@@ -1,6 +1,6 @@
 # 000 True
 
-Find the difference between the largest and smallest values in a nonempty integer array.
+Return the boolean value `true`. The source compares method, property, static-field and constant access with BenchmarkDotNet; the method uses the existing read-only property while preserving its callable interface.
 
 [Current solution](https://github.com/haribo841/C-Sharp-challenges/blob/main/Challenges/Edabit/0%20Very%20Easy/000%20True.cs) | [NUnit tests](https://github.com/haribo841/C-Sharp-challenges/blob/main/Tests/Edabit/0%20Very%20Easy/000%20Test.cs) | [Catalog](Home)
 
@@ -9,10 +9,10 @@ Find the difference between the largest and smallest values in a nonempty intege
 The excerpt below is from `Program`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program
+public static class Program
 {
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
-    public static bool ReturnTrue() => true;
+    public static bool ReturnTrue() => AlwaysTrue;
     public static bool AlwaysTrue => true;
     public static readonly bool trueField = true;
     public const bool TrueConst = true;

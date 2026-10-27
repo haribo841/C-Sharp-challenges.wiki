@@ -9,7 +9,7 @@ Write a function that returns 0 if the input is 1, and returns 1 if the input is
 The excerpt below is from `Program83`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program83
+public static class Program83
 {
     public static int Flip(int y) => 1 - y;
 }

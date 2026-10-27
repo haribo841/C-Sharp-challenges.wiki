@@ -9,7 +9,7 @@ Create a function that takes the age in years and returns the age in days.
 The excerpt below is from `Program5`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program5
+public static class Program5
 {
     public static int CalcAge(int age) => age * 365;
 }

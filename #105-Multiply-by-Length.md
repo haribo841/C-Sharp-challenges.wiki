@@ -9,7 +9,7 @@ Create a function to multiply all of the values in an array by the amount of val
 The excerpt below is from `Program105`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program105
+public static class Program105
 {
     public static int[] MultiplyByLength(int[] arr)
     {

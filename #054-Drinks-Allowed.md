@@ -9,7 +9,7 @@ A bartender is writing a simple program to determine whether he should serve dri
 The excerpt below is from `Program54`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program54
+public static class Program54
 {
     public static bool ShouldServeDrinks(int age, bool on_break) => !on_break && age >= 18;
 }

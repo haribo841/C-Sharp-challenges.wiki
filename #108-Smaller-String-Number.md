@@ -9,7 +9,7 @@ Create a function that returns the smaller number.
 The excerpt below is from `Program108`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program108
+public static class Program108
 {
     public static string SmallerNum(string n1, string n2)
     {

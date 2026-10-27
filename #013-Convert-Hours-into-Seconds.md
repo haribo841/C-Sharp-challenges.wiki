@@ -9,7 +9,7 @@ Write a function that converts hours into seconds.
 The excerpt below is from `Program13`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program13
+public static class Program13
 {
     public static int HowManySeconds(int hours) => hours * 3600;
 }

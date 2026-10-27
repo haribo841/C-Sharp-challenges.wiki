@@ -9,7 +9,7 @@ A student learning C# was trying to make a function. His code should concatenate
 The excerpt below is from `Program16`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program16
+public static class Program16
 {
     public static string NameString(string name)
     {

@@ -9,7 +9,7 @@ Create a function that converts a date formatted as MM/DD/YYYY to YYYYDDMM.
 The excerpt below is from `Program125`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program125
+public static class Program125
 {
     public static string FormatDate(string date)
     {

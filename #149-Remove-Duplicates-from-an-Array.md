@@ -9,7 +9,7 @@ Create a function that takes an array of items, removes all duplicate items and 
 The excerpt below is from `Program149`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program149
+public static class Program149
 {
     public static object[] RemoveDups(object[] str)
     {

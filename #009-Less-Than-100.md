@@ -9,7 +9,7 @@ Given two numbers, return true if the sum of both numbers is less than 100. Othe
 The excerpt below is from `Program9`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program9
+public static class Program9
 {
     public static bool LessThan100(int a, int b) => a + b < 100;
 }

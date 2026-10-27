@@ -9,33 +9,11 @@ Create a function that adds a string ending to each member in an array.
 The excerpt below is from `Program76`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program76
+public static class Program76
 {
     public static string[] AddEnding(string[] arr, string ending)
     {
-        string[] result = new string[arr.Length];
-        int maxLength = 0;
-
-        // Find the maximum length of strings in the input array
-        foreach (string str in arr)
-        {
-            if (str.Length > maxLength)
-                maxLength = str.Length;
-        }
-
-        // Pre-allocate memory for the result strings
-        for (int i = 0; i < arr.Length; i++)
-        {
-            result[i] = new string(' ', maxLength + ending.Length);
-        }
-
-        // Process the strings in parallel
-        Parallel.For(0, arr.Length, i =>
-        {
-            result[i] = arr[i] + ending;
-        });
-
-        return result;
+        return arr.Select(word => word + ending).ToArray();
     }
 }
 ~~~

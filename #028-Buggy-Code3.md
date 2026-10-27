@@ -9,7 +9,7 @@ Fix the code in the code tab to pass this challenge (only syntax errors).
 The excerpt below is from `Program28`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program28
+public static class Program28
 {
     public static string Sumarray(int[] arr)
     {

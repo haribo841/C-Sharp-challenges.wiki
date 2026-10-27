@@ -9,7 +9,7 @@ Create a function that takes a number as an argument and returns "even" for even
 The excerpt below is from `Program56`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program56
+public static class Program56
 {
     public static string IsEvenOrOdd(int num) => num % 2 == 0 ? "even" : "odd";
 }

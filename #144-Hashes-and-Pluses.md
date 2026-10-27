@@ -9,7 +9,7 @@ Create a function that returns the number of hashes and pluses in a string.
 The excerpt below is from `Program144`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program144
+public static class Program144
 {
     public static int[] HashPlusCount(string s)
     {

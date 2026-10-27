@@ -9,7 +9,7 @@ In this challenge, a farmer is asking you to tell him how many legs can be count
 The excerpt below is from `Program21`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program21
+public static class Program21
 {
     public static int Animals(int chickens, int cows, int pigs) => 2 * chickens + 4 * (cows + pigs);
 }

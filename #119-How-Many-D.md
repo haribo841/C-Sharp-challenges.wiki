@@ -9,13 +9,11 @@ Create a function that counts how many D's are in a sentence.
 The excerpt below is from `Program119`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program119
+public static class Program119
 {
     public static int CountDs(string str)
     {
-        int count = 0;
-        foreach (char c in str) { if (c is 'D' or 'd') count++; }
-        return count;
+        return str.Count(character => character is 'D' or 'd');
     }
 }
 ~~~

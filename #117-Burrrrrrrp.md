@@ -9,7 +9,7 @@ Create a function that returns the string "Burp" with the amount of "r's" determ
 The excerpt below is from `Program117`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program117
+public static class Program117
 {
     public static string LongBurp(int b) => "Bu" + new string('r', b) + "p";
 }

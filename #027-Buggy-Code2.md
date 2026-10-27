@@ -9,7 +9,7 @@ Fix the code in the code tab to pass this challenge (only syntax errors).
 The excerpt below is from `Program27`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program27
+public static class Program27
 {
     public static int Maxnum(int n1, int n2)
     {

@@ -9,7 +9,7 @@ Write a function that takes the base and height of a triangle and return its are
 The excerpt below is from `Program6`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program6
+public static class Program6
 {
     public static int TriArea(int b, int h) => b * h / 2;
 }

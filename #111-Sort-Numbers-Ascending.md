@@ -9,13 +9,11 @@ Create a function that takes an array of numbers and returns a new array, sorted
 The excerpt below is from `Program111`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program111
+public static class Program111
 {
-    public static int[] SortNumsAscending(int[] arr)
+    public static int[] SortNumsAscending(int[]? arr)
     {
-        int[] a = new int[arr.Length];
-        a = arr.Order().ToArray();
-        return a;
+        return arr?.Order().ToArray() ?? Array.Empty<int>();
     }
 }
 ~~~

@@ -9,16 +9,14 @@ Create a function to concatenate two integer arrays.
 The excerpt below is from `Program86`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program86
+public static class Program86
 {
-    public static int[] ConcatArrays(int[] arr1, int[] arr2)// => arr1.Concat(arr2).ToArray(); slower
+    public static int[] ConcatArrays(int[] arr1, int[] arr2)
     {
-        {
-            int[] result = new int[arr1.Length + arr2.Length];
-            Array.Copy(arr1, result, arr1.Length);
-            Array.Copy(arr2, 0, result, arr1.Length, arr2.Length);
-            return result;
-        }
+        int[] result = new int[arr1.Length + arr2.Length];
+        Array.Copy(arr1, result, arr1.Length);
+        Array.Copy(arr2, 0, result, arr1.Length, arr2.Length);
+        return result;
     }
 }
 ~~~

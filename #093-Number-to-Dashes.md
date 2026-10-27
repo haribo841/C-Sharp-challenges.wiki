@@ -9,7 +9,7 @@ Create a function that takes a number (from 1 - 60) and returns a corresponding 
 The excerpt below is from `Program93`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program93
+public static class Program93
 {
     public static string Go(int num) => new('-', num);
 }

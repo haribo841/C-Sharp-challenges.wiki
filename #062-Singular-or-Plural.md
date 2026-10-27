@@ -9,7 +9,7 @@ Create a function that takes in a word and determines whether or not it is plura
 The excerpt below is from `Program62`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program62
+public static class Program62
 {
     public static bool IsPlural(string word) => word[^1] == 's';
 }

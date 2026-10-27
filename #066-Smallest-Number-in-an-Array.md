@@ -9,7 +9,7 @@ Create a function that takes an array of numbers and returns the smallest number
 The excerpt below is from `Program66`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program66
+public static class Program66
 {
     public static double FindSmallestNum(double[] arr)
     {

@@ -9,7 +9,7 @@ Create a function that takes an array and a string as arguments and returns the 
 The excerpt below is from `Program94`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program94
+public static class Program94
 {
     public static int FindIndex(string[] arr, string str)
     {

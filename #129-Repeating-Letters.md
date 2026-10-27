@@ -9,7 +9,7 @@ Create a function that takes a string and returns a string in which each charact
 The excerpt below is from `Program129`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program129
+public static class Program129
 {
     public static string DoubleChar(string str)
     {

@@ -9,7 +9,7 @@ Consider a && b: a is checked if it is true or false. If a is false, false is re
 The excerpt below is from `Program17`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program17
+public static class Program17
 {
     public static bool And(bool x, bool y) => x && y;
 }

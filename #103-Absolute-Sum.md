@@ -9,7 +9,7 @@ Take an array of integers (positive or negative or both) and return the sum of t
 The excerpt below is from `Program103`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program103
+public static class Program103
 {
     public static int GetAbsSum(int[] arr)
     {

@@ -9,7 +9,7 @@ Create a function that returns true if a string is empty and false otherwise.
 The excerpt below is from `Program50`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program50
+public static class Program50
 {
     public static bool IsEmpty(string str) => string.IsNullOrEmpty(str);
 }

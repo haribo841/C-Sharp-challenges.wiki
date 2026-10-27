@@ -9,7 +9,7 @@ Create a function that computes the hamming distance between two strings.
 The excerpt below is from `Program106`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program106
+public static class Program106
 {
     public static int HammingDistance(string str1, string str2)
     {

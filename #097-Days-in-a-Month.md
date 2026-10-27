@@ -9,7 +9,7 @@ Create a function that takes the month and year (as integers) and returns the nu
 The excerpt below is from `Program97`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program97
+public static class Program97
 {
     public static int Days(int month, int year) => DateTime.DaysInMonth(year, month);
 }

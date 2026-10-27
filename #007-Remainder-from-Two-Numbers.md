@@ -1,6 +1,6 @@
 # 007 Remainder from Two Numbers
 
-Find the difference between the largest and smallest values in a nonempty integer array.
+Return the integer remainder when the first number is divided by the second, using C# remainder semantics.
 
 [Current solution](https://github.com/haribo841/C-Sharp-challenges/blob/main/Challenges/Edabit/0%20Very%20Easy/007%20Remainder%20from%20Two%20Numbers.cs) | [NUnit tests](https://github.com/haribo841/C-Sharp-challenges/blob/main/Tests/Edabit/0%20Very%20Easy/007%20Test.cs) | [Catalog](Home)
 
@@ -9,7 +9,7 @@ Find the difference between the largest and smallest values in a nonempty intege
 The excerpt below is from `Program7`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program7
+public static class Program7
 {
     public static int Remainder(int x, int y) => x % y;
 }

@@ -9,7 +9,7 @@ Given a word, create a function that checks whether it is a palindrome.
 The excerpt below is from `Program151`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program151
+public static class Program151
 {
     public static bool CheckPalindrome(string str)
     {

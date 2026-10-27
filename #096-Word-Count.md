@@ -9,7 +9,7 @@ Create a function that takes a string and returns the word count. The string wil
 The excerpt below is from `Program96`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program96
+public static class Program96
 {
     public static int CountWords(string str) => str.Split(new[] { ' ', '\t', '\n', '\r' }, StringSplitOptions.RemoveEmptyEntries).Length;
 }

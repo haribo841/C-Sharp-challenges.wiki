@@ -9,7 +9,7 @@ Create a function that calculates the area of a rectangle. If the arguments are 
 The excerpt below is from `Program49`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program49
+public static class Program49
 {
     public static int Area(int h, int w) => h <= 0 || w <= 0 ? -1 : h * w;
 }

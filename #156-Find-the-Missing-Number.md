@@ -9,7 +9,7 @@ Create a function that takes an array of numbers between 1 and 10 (excluding one
 The excerpt below is from `Program156`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program156
+public static class Program156
 {
     public static int MissingNum(int[] arr)
     {

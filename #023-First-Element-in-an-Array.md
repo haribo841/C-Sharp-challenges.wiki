@@ -9,7 +9,7 @@ Create a function that takes an array containing only values of the same type an
 The excerpt below is from `Program23`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program23
+public static class Program23
 {
     public static object GetFirstValue(object[] arr) => arr[0];
 }

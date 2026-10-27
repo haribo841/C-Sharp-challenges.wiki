@@ -9,7 +9,7 @@ Create a function that takes a string and returns a string with spaces in betwee
 The excerpt below is from `Program143`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program143
+public static class Program143
 {
     public static string SpaceMeOut(string str)
     {

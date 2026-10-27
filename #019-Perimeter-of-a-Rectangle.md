@@ -9,7 +9,7 @@ Create a function that takes length and width and finds the perimeter of a recta
 The excerpt below is from `Program19`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program19
+public static class Program19
 {
     public static int FindPerimeter(int length, int width) => (length + width)*2;
 }

@@ -9,7 +9,7 @@ Write two functions: 1. toInt() : A function to convert a string to an integer. 
 The excerpt below is from `Program64`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program64
+public static class Program64
 {
     public static int ToInt(string str) => int.Parse(str);
     public static string ToStr(int num) => num.ToString();

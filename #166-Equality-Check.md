@@ -13,7 +13,7 @@ Require the same runtime type and equal value. The tests distinguish an integer 
 The excerpt below is from `Program166`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program166
+public static class Program166
 {
     public static bool CheckEquality(object? a, object? b)
     {

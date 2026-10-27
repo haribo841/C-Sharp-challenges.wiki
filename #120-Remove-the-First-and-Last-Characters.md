@@ -9,7 +9,7 @@ Create a function that removes the first and last characters from a string.
 The excerpt below is from `Program120`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program120
+public static class Program120
 {
     public static string RemoveFirstLast(string str) => str.Length > 2 ? str[1..^1] : str;
 }

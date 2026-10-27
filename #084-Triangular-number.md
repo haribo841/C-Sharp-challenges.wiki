@@ -9,7 +9,7 @@ Create a function that takes a number as an argument. Add up all the numbers fro
 The excerpt below is from `Program84`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program84
+public static class Program84
 {
     public static int AddUp(int num) => num * (num + 1) / 2;
 }

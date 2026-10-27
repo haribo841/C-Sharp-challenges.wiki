@@ -9,7 +9,7 @@ Create a function that takes an array of hurdle heights and a jumper's jump heig
 The excerpt below is from `Program99`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program99
+public static class Program99
 {
     public static bool HurdleJump(int[] hurdles, int jumpHeight) => hurdles.All(hurdle => hurdle <= jumpHeight);
 }

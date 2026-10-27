@@ -9,16 +9,11 @@ Create a function that counts the number of syllables a word has. Each syllable 
 The excerpt below is from `Program98`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program98
+public static class Program98
 {
     public static int NumberSyllables(string word)
     {
-        int syllableCount = 1; // Initialize to 1 because a single-word input has at least 1 syllable
-        foreach (char c in word)
-        {
-            if (c == '-') syllableCount++;
-        }
-        return syllableCount;
+        return 1 + word.Count(character => character == '-');
     }
 }
 ~~~

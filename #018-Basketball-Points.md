@@ -9,7 +9,7 @@ You are counting points for a basketball game, given the amount of 3-pointers sc
 The excerpt below is from `Program18`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program18
+public static class Program18
 {
     public static int Points(int twoPointers, int threePointers) => twoPointers * 2 + threePointers * 3;
 }

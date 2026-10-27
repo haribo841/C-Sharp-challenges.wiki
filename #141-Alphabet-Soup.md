@@ -9,7 +9,7 @@ Create a function that takes a string and returns a string with its letters in a
 The excerpt below is from `Program141`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program141
+public static class Program141
 {
     public static string AlphabetSoup(string str)
     {

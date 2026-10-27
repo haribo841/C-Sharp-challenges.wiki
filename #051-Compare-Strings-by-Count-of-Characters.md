@@ -9,7 +9,7 @@ Create a function that takes two strings as arguments and return either true or 
 The excerpt below is from `Program51`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program51
+public static class Program51
 {
     public static bool Comp(string str1, string str2) => str1.Length == str2.Length;
 }

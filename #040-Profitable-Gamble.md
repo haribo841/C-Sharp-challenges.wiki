@@ -9,7 +9,7 @@ Create a function that takes three arguments prob, prize, pay and returns true i
 The excerpt below is from `Program40`. The linked source file retains any required imports and benchmark classes.
 
 ~~~csharp
-public class Program40
+public static class Program40
 {
     public static bool ProfitableGamble(double prob, int prize, double pay) => prob * prize > pay;
 }
