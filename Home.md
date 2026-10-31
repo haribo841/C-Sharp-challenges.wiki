@@ -201,3 +201,7 @@ The shared mathematics samples are [Fibonacci](Fibonacci) and [integer powers](P
 Current code and test links appear before preserved historical explanations. Historical diagrams and performance claims are retained as reference, not as new benchmark results. The exact source and test files are the behavior record for each exercise.
 
 Additional edge cases are covered by the [cross-cutting regression tests](https://github.com/haribo841/C-Sharp-challenges/blob/main/Tests/SonarRegressionTests.cs). Historical alternatives removed from compiled C# are retained in the [implementation-notes archive](https://github.com/haribo841/C-Sharp-challenges/blob/main/docs/archive/commented-code-2026-10-27.md).
+
+## Repository guide
+
+[Getting started](Getting-Started) | [Project map and checks](Project-Map) | [Sources, attribution and reuse](Sources-and-Reuse)

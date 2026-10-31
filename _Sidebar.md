@@ -194,3 +194,5 @@
 
 - [Fibonacci](Fibonacci)
 - [Integer powers](Power)
+
+[Repository guide](Getting-Started) | [Project map](Project-Map) | [Sources and reuse](Sources-and-Reuse)
